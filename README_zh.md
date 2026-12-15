@@ -2,9 +2,9 @@
 
 [English](README.md) · [在线漫游（52 个全景）](https://spatiaos.github.io/Wudaokou/#a03) · [原始提示词](PROMPT.md) · [制作手记](MAKING_OF.md) · [下载 Blender 工程](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/Wudaokou.blend) · [命令行取景示例](examples/README.md)
 
-![从优盛广场上方望向五道口站，一列地铁横跨成府路](images/frommap.jpg)
+![清华科技园台阶、廊架与两侧写字楼](images/film06.jpg)
 
-*第 1136 帧，从优盛广场上方朝西北拍摄（独立测试机位，未收入成片剪辑）。*
+*正片第 6 镜（第 686 帧），清华科技园主台阶与中央廊架。*
 
 这是一个用 Python 脚本在 Blender 里程序化重建的北京五道口三维场景，重点建模区域约 2.38 平方千米，覆盖 13 号线五道口站、成府路、华清嘉园、优盛广场、清华科技园、原点大厦到清华东南门一带。项目从一条[中文提示词](PROMPT.md)出发，在 Codex（GPT-6.3-Astra，persistent 模式）中完成地理数据处理、建模脚本编写、材质灯光与声音合成，期间结合实景资料做了核对、修改与重拍。
 

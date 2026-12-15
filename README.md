@@ -2,9 +2,9 @@
 
 [中文说明](README_zh.md) · [Interactive 360° Tour (52 spots)](https://spatiaos.github.io/Wudaokou/#a03) · [Original Prompt](PROMPT.md) · [Making of (中文)](MAKING_OF.md) · [Download .blend](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/Wudaokou.blend) · [Render Examples](examples/README.md)
 
-![Looking across Chengfu Road from above U-Center](images/frommap.jpg)
+![TusPark plaza steps, central canopy, and glass office towers](images/film06.jpg)
 
-*Frame 1136, looking northwest across Chengfu Road from a test camera placed above U-Center (outside the main film edit).*
+*Shot 6 (Frame 686) of the 12-shot film: main steps and canopy at TusPark (Tsinghua Science Park).*
 
 A procedural 3D reconstruction of Wudaokou, Beijing (~2.38 km²) in Blender 4.5, covering Line 13 Wudaokou Station, Chengfu Road, U-Center, Huaqing Jiayuan, TusPark, and the approach to Tsinghua University. Built with Codex (`GPT-6.3-Astra` in persistent mode) starting from a single [Chinese prompt](PROMPT.md), followed by street-level verification, revisions, and multi-pass Cycles rendering.
 
