@@ -5,9 +5,9 @@ blender --disable-autoexec Wudaokou.blend --python Tools/WDK_Scout.py.
 The N sidebar in each 3D viewport then offers a 五道口 tab. No installation
 is required. Neither image files nor the atlas are needed by this script.
 
-The optional map field accepts one line of numeric WDK1 parameters from
-Fieldwork/index.html. Paste explicitly, then select 建立. This script never
-inspects the clipboard or executes any part of the input as code.
+The optional pose field accepts one line of numeric WDK1 parameters:
+"WDK1 east north elevation bearing pitch focal_mm frame". Paste explicitly,
+then select 建立. This script never inspects the clipboard or executes input as code.
 
 Preview and walk change the viewport and playhead. Explicitly choosing
 "将当前视角存为机位" or "建立" creates a linked shooting scene with independent
@@ -568,7 +568,7 @@ def _map_probe(text):
     values = text.strip().split()
     if (len(text) > 160 or len(values) != 8 or values[0] != 'WDK1'
             or any(not re.fullmatch(r'-?[0-9]{1,4}(?:[.][0-9]{1,5})?', n) for n in values[1:])):
-        raise ValueError('请粘贴「自选机位」复制的整行 WDK1 参数')
+        raise ValueError('请输入格式为 "WDK1 东 北 标高 方位 俯仰 焦距 帧号" 的整行参数')
     x, y, z, yaw, pitch, lens, frame = map(float, values[1:])
     if not (-1000 <= x <= 620 and -680 <= y <= 790 and .1 <= z <= 300):
         raise ValueError('相机坐标超出了取景地图的范围')
@@ -869,7 +869,7 @@ def register():
     if callable(previous):
         previous()
     bpy.types.WindowManager.wdk_pose_text = StringProperty(
-        name='地图', description='粘贴取景手记「自选机位」生成的 WDK1 纯数字参数，再点右侧的建立',
+        name='地图', description='输入 "WDK1 东 北 标高 方位 俯仰 焦距 帧号" 纯数字参数，再点右侧的建立',
         default='', maxlen=161, options={'SKIP_SAVE'})
     bpy.types.WindowManager.wdk_area = EnumProperty(name='区域', items=SECTIONS, default='a', options={'SKIP_SAVE'})
     bpy.types.WindowManager.wdk_set_frame = BoolProperty(name='切至建议帧', default=True, options={'SKIP_SAVE'})

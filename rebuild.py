@@ -30,11 +30,16 @@ def main():
     if not a.modified:
         manifest=(ROOT/'inputs.sha256').read_text(encoding='utf-8').splitlines()
         editing=(ROOT/'editing.sha256').read_text(encoding='utf-8').splitlines()
-        bad=[]
+        missing,bad=[],[]
         for row in manifest+editing:
             val,path=row.split('  ',1)
             f=ROOT/path
-            if not f.is_file() or sha256(f)!=val:bad.append(path)
+            if not f.is_file():missing.append(path)
+            elif sha256(f)!=val:bad.append(path)
+        if missing:
+            hint=' (Git clone omits geo/, art/, sound/ and tracks/; download SourceKit.zip from GitHub Releases to rebuild from source)' if any(p.startswith(('geo/','art/','sound/','tracks/')) for p in missing) else ''
+            shown=', '.join(missing[:8])+(f' (+{len(missing)-8} more)' if len(missing)>8 else '')
+            raise FileNotFoundError(f'Missing {len(missing)} input files: {shown}{hint}')
         if bad:raise ValueError('Input hashes changed: '+', '.join(bad))
         print('Verified',len(manifest),'production inputs and',len(editing),'editing inputs.',flush=True)
     if a.only_check:return

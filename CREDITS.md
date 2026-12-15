@@ -10,7 +10,7 @@
 
 ## 表面材质
 
-下列 20 组材质来自 [Poly Haven](https://polyhaven.com/textures)，按 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 标识下载。80 张源图的来源、分辨率和哈希见 art/license.json。
+下列 20 组材质来自 [Poly Haven](https://polyhaven.com/textures)，按 [CC0](https://creativecommons.org/publicdomain/zero/1.0/) 标识下载。80 张源图的来源、分辨率和哈希见 [LICENSES/textures.json](LICENSES/textures.json)（在 `SourceKit.zip` 中位于 `art/license.json`）。
 
 | 材质 | 来源作者 |
 | --- | --- |
@@ -37,7 +37,7 @@
 
 ## 车辆和字体
 
-11 款 GLB 原型取自 Mint 的下列 CC0 条目。车辆配色、车牌、局部构造和运动由本工程处理。文件校验见 art/vehicles/cc0.json。
+11 款 GLB 原型取自 Mint 的下列 CC0 条目。车辆配色、车牌、局部构造和运动由本工程处理。文件校验见 [LICENSES/vehicles.json](LICENSES/vehicles.json)（在 `SourceKit.zip` 中位于 `art/vehicles/cc0.json`）。
 
 - [realistic-modern-car](https://mint.gg/free-3d-models/realistic-modern-car)
 - [black-sedan-car](https://mint.gg/free-3d-models/black-sedan-car)
@@ -51,7 +51,7 @@
 - [white-suv](https://mint.gg/free-3d-models/white-suv)
 - [blue-electric-hatchback](https://mint.gg/free-3d-models/blue-electric-hatchback)
 
-[Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) 随附完整字体授权文本 art/OFL.txt。Copyright 2014-2021 Adobe，SIL Open Font License 1.1。城市里可见的品牌、楼名与机构标识归相应权利人。
+[Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) 随附完整字体授权文本 [LICENSES/OFL.txt](LICENSES/OFL.txt)（在 `SourceKit.zip` 中位于 `art/OFL.txt`）。Copyright 2014-2021 Adobe，SIL Open Font License 1.1。城市里可见的品牌、楼名与机构标识归相应权利人。
 
 ## 现场参照
 

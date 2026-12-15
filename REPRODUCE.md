@@ -2,6 +2,8 @@
 
 这是 Blender 城市场景的制作包。直接打开交付目录的 `Wudaokou.blend` 即可改动或渲染原工程。希望修改片区生成规则、镜头曲线、材质或声音合成时，再按本文从源文件重新组装。
 
+> 注：本文目录与命令对应 [Releases](https://github.com/SpatiaOS/Wudaokou/releases) 中 `SourceKit.zip` 解压后的 `Workshop/` 目录结构。Git 仓库仅保留源码、校验记录和网页预览，不含 `geo/`、`art/`、`sound/`、`tracks/` 等制作输入包；Release 下载文件的 SHA-256 见仓库内的 [examples/RELEASE.sha256](examples/RELEASE.sha256)。若仅用已打包的 `Wudaokou.blend` 命令行拍单帧，可直接在 Git 仓库根目录运行，见 [examples/README.md](examples/README.md)。
+
 公开版工程清除了内部工作目录记录。公开版 SHA-256 为 `f6e618d1e99678552a4d1fed5ed7833330fd3f1cbc8b28d8a53cb7d67b559fef`。
 
 正片、连续航线、全景及 A、B、C 系列照片使用同一城市的拍摄版，SHA-256 为 `1f0df6bdfb3c8442bf27d3e999132e3f302c12faf7b2b583792aa2db71d65a52`。交付前将「色彩平衡」与「椭圆遮罩」分别放入 Blender 原生合成节点组，解决 4.5.17 载入后链接复制场景时的保存问题。按 Tab 可进入节点组编辑。物体、材质、灯光、相机和时间线保持原状。可选的 S 系列步行样片直接由交付工程拍摄。两版的相同设置抽拍及保存检查见 `checks/editing/`。

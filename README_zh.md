@@ -1,50 +1,52 @@
-# 五道口 Wudaokou · 在 Blender 里重拍北京的一条街
+# 五道口 · Wudaokou
 
-[English](README.md) · [在线漫游](https://spatiaos.github.io/Wudaokou/#a03) · [原始提示词](PROMPT.md) · [制作手记](MAKING_OF.md) · [下载工程](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/Wudaokou.blend) · [取景示例](examples/README.md)
+[English](README.md) · [在线漫游（52 个全景）](https://spatiaos.github.io/Wudaokou/#a03) · [原始提示词](PROMPT.md) · [制作手记](MAKING_OF.md) · [下载 Blender 工程](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/Wudaokou.blend) · [命令行取景示例](examples/README.md)
 
 ![从优盛广场上方望向五道口站，一列地铁横跨成府路](images/frommap.jpg)
 
-*第 1136 帧，从优盛广场上方朝西北看。这是为测试自由取景另拍的一张照片。*
+*第 1136 帧，从优盛广场上方朝西北拍摄（独立测试机位，未收入成片剪辑）。*
 
-如果你在五道口下过地铁，大概能从这座桥认出成府路。把相机移到桥下，朝东看是优盛广场，回头往西走，能一路走到原点大厦。
+这是一个用 Python 脚本在 Blender 里程序化重建的北京五道口三维场景，重点建模区域约 2.38 平方千米，覆盖 13 号线五道口站、成府路、华清嘉园、优盛广场、清华科技园、原点大厦到清华东南门一带。项目从一条[中文提示词](PROMPT.md)出发，在 Codex（GPT-6.3-Astra，persistent 模式）中完成地理数据处理、建模脚本编写、材质灯光与声音合成，期间结合实景资料做了核对、修改与重拍。
 
-同一个 Blender 工程拍了两部 60 秒的 4K 短片。《五道口》用 12 个镜头，从白天拍到暮色。《沿成府路》只用一台相机，从优盛广场下降，穿过站桥，在中关村东路右转，飞到清华东南门前。全程约 976 米。
+基于同一个场景渲染了两部 60 秒 4K 短片：《五道口》由 12 个镜头剪辑而成，从白天过渡到暮色；《沿成府路》不切镜头，单机从优盛广场下降穿过高架站桥，在中关村东路右转飞抵清华东南门前，全程约 976 米。
 
-| 从列车看站台 | 从街上看华清嘉园底商 |
+| 13 号线站台与列车 | 华清嘉园底商 |
 | --- | --- |
 | ![A14 站台](images/a14.jpg) | ![B08 底商](images/b08.jpg) |
 
-## 下载与观看
+## 在线观看与文件下载
 
-[看 12 镜头正片](https://spatiaos.github.io/Wudaokou/#a03/feature/1) · [沿成府路一镜到底](https://spatiaos.github.io/Wudaokou/#a03/route/1) · [浏览 52 个全景机位](https://spatiaos.github.io/Wudaokou/#a03)
+在线预览（720p 视频与 4096 × 2048 全景）：[12 镜头正片](https://spatiaos.github.io/Wudaokou/#a03/feature/1) · [沿成府路一镜到底](https://spatiaos.github.io/Wudaokou/#a03/route/1) · [52 个全景机位漫游](https://spatiaos.github.io/Wudaokou/#a03)
 
-| 下载 | 大小 | 用途 |
+| 文件 | 大小 | 说明 |
 | --- | ---: | --- |
-| [Wudaokou.blend](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/Wudaokou.blend) | 403 MiB | 直接用 Blender 4.5.17 LTS 打开，贴图与声音已内嵌 |
-| [SourceKit.zip](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/SourceKit.zip) | 192 MiB | 可离线重建的制作输入、源码、检查结果和素材许可 |
-| [《五道口》](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/Wudaokou.mp4) | 577 MiB | 3840 × 2160，24 fps，含混音和纯环境声轨 |
-| [《沿成府路》](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/AlongChengfu.mp4) | 540 MiB | 3840 × 2160，24 fps，约 976 米连续飞行 |
+| [Wudaokou.blend](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/Wudaokou.blend) | 403 MiB | Blender 4.5.17 LTS 工程，含 65 台相机，贴图、动画与声音均已打包内嵌 |
+| [SourceKit.zip](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/SourceKit.zip) | 192 MiB | 离线重建包，含裁剪后的地理输入、贴图与车辆源素材、源码、检查记录和许可文件 |
+| [Wudaokou.mp4](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/Wudaokou.mp4) | 577 MiB | 《五道口》4K（3840 × 2160，24 fps），含配乐混音轨与纯城市环境声轨 |
+| [AlongChengfu.mp4](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/AlongChengfu.mp4) | 540 MiB | 《沿成府路》4K（3840 × 2160，24 fps），约 976 米连续飞行 |
 
-网页使用 720p 影片和 4096 × 2048 全景。GitHub 自动生成的源码压缩包不含全部制作输入。需要重建时，请下载上表的 SourceKit，解压后先在 Workshop 中执行 `python3 rebuild.py --only-check`。详见[制作指南](REPRODUCE.md)、[文件校验](examples/RELEASE.sha256)和[分项许可](LICENSES.md)。
+Git 仓库只保留源码、校验记录和网页预览，不含贴图、音频与地图数据包（GitHub 自动生成的 Source code 压缩包同样不含）。如需从头组装 `.blend` 工程，请下载上表的 `SourceKit.zip`，解压后在 `Workshop/` 目录先运行 `python3 rebuild.py --only-check`。完整依赖与渲染命令见[重建指南](REPRODUCE.md)，校验值见 [RELEASE.sha256](examples/RELEASE.sha256)。
 
-## 原点大厦去哪了
+## 使用与代码入口
 
-第一次按现场照片估算机位，近处的住宅正好挡住了原点大厦。我们保留了住宅，把相机向东移约 34 米、向北移约 39 米，降低约 1 米，再调焦距和俯角，就在同一帧看到了路口。
+- **直接打开取景**：用 Blender 4.5.17 LTS 打开 `Wudaokou.blend`（修改前建议另存副本），无需安装插件或开启脚本自动执行。场景面数较多，建议先在实体模式下选好机位，再切到渲染预览；命令行抽拍单帧见 [examples/README.md](examples/README.md)。
+- **阅读或修改生成逻辑**：组装总入口是 `rebuild.py`。道路中心线与局部米制坐标在 [`src/siteplan.py`](src/siteplan.py)，高架车站与列车在 [`src/metro.py`](src/metro.py)，周边建筑在 [`src/urban.py`](src/urban.py)，Blender 场景装配在 [`src/assemble.py`](src/assemble.py)，12 镜头分镜与连续航线分别在 [`src/film.py`](src/film.py) 和 [`src/through.py`](src/through.py)。
+- **制作过程与提示词**：[PROMPT.md](PROMPT.md) 保存了开场提示词原文，[MAKING_OF.md](MAKING_OF.md) 记录了路网处理、机位校对与渲染细节。
 
-| 最初的机位 | 调整后的机位 |
+## 空间校对与场景局限
+
+| 初始估算机位 | 调整后机位 |
 | --- | --- |
 | ![住宅遮挡视线](images/FirstPosition.jpg) | ![原点大厦和路口](images/p29.jpg) |
 
-两张都是模型渲染图。取景参考了 [FTA 的项目实拍和图纸](https://www.archina.com/index.php?a=show&g=works&id=160462&m=index)。这也是检查三维场景的一种办法，换个位置，看看建筑之间的遮挡关系是否仍然合理。
+对照 [FTA 的原点大厦项目实拍与图纸](https://www.archina.com/index.php?a=show&g=works&id=160462&m=index)测试取景时，按照片初次估算的相机位置恰好被近处住宅楼挡住（左图）。保留这栋住宅不动，把相机向东移约 34 米、向北移约 39 米、降低约 1 米并重调焦距与俯角后，在同一时刻拍到了右图的路口。
 
-## 从哪里改起
+场景为短片拍摄而建，楼体背面、室内与远景做了简化，沿街店招、车流与光线综合了不同年份的公开参考并有艺术加工，不可用于测绘或导航。如果你发现某处熟悉的街角与现实有出入，欢迎在 Issue 中附上机位编号、朝向和大致年份。
 
-- **想试同一个任务**　[原始提示词](PROMPT.md)保留了最初发给 Codex 的文字。制作会话使用 GPT-6.3-Astra 和 persistent 模式，后续还经历了实景核对、修改与重拍。重复提示词会产生不同结果。
-- **想自己拍一张**　使用 Blender 4.5.17 LTS 打开 `Wudaokou.blend`，先另存副本。贴图、动画和声音已打包，浏览原场景无需安装插件。建议先用实体显示，框定取景范围后再切换到渲染预览。
-- **想改这条街**　从 `src/siteplan.py` 看道路和地块怎样定位，再读 `src/metro.py` 的站桥和列车、`src/film.py` 的分镜以及 `src/through.py` 的连续航线。制作包的入口是 `rebuild.py`。
+## 许可与致谢
 
-重点建模区约 2.38 平方千米。楼体背面、室内与远景有简化，店铺、车流和光线取自不同时间或经过艺术处理。欢迎指出你熟悉的街角有什么不同，附上机位、朝向和大致年份尤其有用。
+- 原创代码：[GPL-3.0-or-later](LICENSE)
+- 原创三维美术、音频、成片与文档：[CC BY 4.0](LICENSES.md)
+- 地图数据：© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，按 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供
 
-地图数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，按 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供。场景仅供创作与取景参考，不用于测绘或导航。
-
-原创代码采用 GPL-3.0-or-later，原创美术及影片采用 CC BY 4.0。第三方资源详见[来源](CREDITS.md)。
+分项授权说明见 [LICENSES.md](LICENSES.md)，第三方地图、地形、贴图、车辆与字体来源见 [CREDITS.md](CREDITS.md)。
