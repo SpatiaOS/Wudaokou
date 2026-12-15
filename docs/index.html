@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=4,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#101820">
+  <title>五道口 · 城市取景图册</title>
+  <link rel="icon" type="image/svg+xml" href="ui/mark.svg">
+  <link rel="stylesheet" href="ui/tour.css">
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+ <symbol id="i-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.8"/><path d="M10 7.8l6.45 4.2L10 16.2Z" stroke-width="1.1" fill="currentColor"/></symbol>
+ <symbol id="i-still" viewBox="0 0 24 24"><path d="M2.5 8a2 2 0 0 1 2-2H7l2-2.6h6L17 6h2.5a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-15a2 2 0 0 1-2-2Z"/><circle cx="12" cy="12.5" r="4"/></symbol>
+ <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+ <symbol id="i-map" viewBox="0 0 24 24"><path d="M3 5l6-2.5 6 3L21 3v16l-6 2.5-6-3L3 21zM9 2.5v16m6-13v16"/></symbol>
+ <symbol id="i-near" viewBox="0 0 24 24"><path d="M3 18V5l8 3.5V3l10 5v12l-10-5z"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21.4C10 19 4.4 13.7 4.4 9.3a7.6 7.6 0 1 1 15.2 0C19.6 13.7 14 19 12 21.4Z"/><circle cx="12" cy="9.4" r="2.6"/></symbol>
+ <symbol id="i-prev" viewBox="0 0 24 24"><path d="M16 4l-8 8 8 8"/></symbol>
+ <symbol id="i-next" viewBox="0 0 24 24"><path d="M8 4l8 8-8 8"/></symbol>
+ <symbol id="i-open" viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></symbol>
+ <symbol id="i-restore" viewBox="0 0 24 24"><path d="M3 9h6V3m6 0v6h6M3 15h6v6m6 0v-6h6"/></symbol>
+ <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1.6 12C6 3.1 18 3.1 22.4 12 18 20.9 6 20.9 1.6 12Z"/><circle cx="12" cy="12" r="3.3"/></symbol>
+ <symbol id="i-eyeoff" viewBox="0 0 24 24"><path d="M1.7 12C6 3.2 18 3.2 22.3 12 18 20.8 6 20.8 1.7 12ZM3 3l18 18"/></symbol>
+ <symbol id="i-zero" viewBox="0 0 24 24"><path d="M5 9V3M5 9h6M5 9c1.8-6.4 12.8-7.1 15.1.6C23.2 20.2 8 25.1 4.1 15.3"/></symbol>
+ <symbol id="i-orbit" viewBox="0 0 24 24"><path d="M7 16.9c-3.3-.9-5.5-2.8-5.5-4.9 0-3.1 4.7-5.6 10.5-5.6s10.5 2.5 10.5 5.6c0 3.2-4.7 5.7-10.5 5.7H9m4-3.8L9 17.7l4 3.5"/><circle cx="12" cy="11.8" r="1.3"/></symbol>
+ <symbol id="i-about" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16.7v-5.9M12 7.5v.5"/></symbol>
+ <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+ <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+ <symbol id="i-move" viewBox="0 0 24 24"><path d="M3 11h18m-5-5 5 5-5 5M8 6l-5 5 5 5M12 21V1"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></symbol>
+ <symbol id="i-coord" viewBox="0 0 24 24"><path d="M12 2v5M2 12h5M12 17v5M17 12h5"/><circle cx="12" cy="12" r="7.3"/><circle cx="12" cy="12" r="1"/></symbol>
+</defs></svg>
+<main id="world">
+  <div id="backdrop"><img id="fallback" src="views/a01.jpg" alt="五道口上空"></div>
+  <canvas id="view" aria-label="拖动环顾四周，滚轮调整视角" tabindex="0"></canvas>
+  <div id="jump" aria-label="附近的其他取景点"></div>
+  <div id="wait" role="status"><span></span><b>正在读取全景</b></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <section id="overlay" aria-label="取景控制栏">
+    <div id="fade"></div>
+    <header>
+      <button id="brand" title="回到五道口上空" aria-label="回到五道口上空">
+        <img src="ui/mark.svg" alt=""><span><strong>五道口</strong><small>WUDAOKOU</small></span>
+      </button>
+      <button id="bearing" title="转向正北" aria-label="转向正北">
+        <canvas id="dial" width="600" height="66"></canvas>
+        <span><i></i><b>北</b> <em>000°</em></span>
+      </button>
+      <nav>
+        <button id="movie" title="播放影片  V" aria-label="播放影片"><svg><use href="#i-play"/></svg><span>影片</span></button>
+        <button id="catalogue" aria-label="全部机位" title="全部机位  G"><svg><use href="#i-grid"/></svg><span>全部机位</span></button>
+        <button id="mapopen" aria-label="地图" title="按地图选点  M"><svg><use href="#i-map"/></svg><span>地图</span></button>
+        <div class="line"></div>
+        <button id="help" aria-label="使用说明" title="使用说明  ?"><svg><use href="#i-about"/></svg></button>
+        <button id="clean" title="隐藏界面  H" aria-label="隐藏界面"><svg><use href="#i-eyeoff"/></svg></button>
+        <button id="full" title="全屏  F" aria-label="全屏"><svg><use href="#i-open"/></svg></button>
+      </nav>
+    </header>
+    <div id="message"><svg><use href="#i-move"/></svg><span>拖动环顾四周，滚轮调整视角</span></div>
+    <aside id="caption" aria-live="polite">
+      <div class="kicker"><b id="code">A01</b><span id="zone">13 号线</span><i></i><span id="phase">日间</span></div>
+      <h1 id="title">五道口上空</h1>
+      <div class="subtitle" id="subtitle">Above Wudaokou</div>
+    </aside>
+    <div id="locator">
+      <button id="mini" aria-label="展开全景地图" title="展开取景地图  M">
+        <canvas id="smallMap"></canvas>
+        <span id="north">N</span>
+        <span class="corner"><svg><use href="#i-open"/></svg></span>
+      </button>
+      <div class="attribution">© <a target="_blank" rel="noreferrer" href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</div>
+    </div>
+    <footer>
+      <div id="pager">
+        <button id="prev" aria-label="上一机位" title="上一机位  ["><svg><use href="#i-prev"/></svg></button>
+        <button id="count" aria-label="全部机位"><b>01</b><i>/</i>52</button>
+        <button id="next" aria-label="下一机位" title="下一机位  ]"><svg><use href="#i-next"/></svg></button>
+      </div>
+      <div id="tools">
+        <button id="zoomout" aria-label="拉远" title="拉远  −"><svg><use href="#i-minus"/></svg></button>
+        <button id="zoomin" aria-label="拉近" title="拉近  +"><svg><use href="#i-plus"/></svg></button>
+        <button id="reset" aria-label="恢复原机位" title="恢复原机位  R"><svg><use href="#i-zero"/></svg></button>
+        <div class="line"></div>
+        <button id="plate" aria-label="原生相机静帧" title="原生相机静帧  S"><svg><use href="#i-still"/></svg></button>
+        <button id="pins" aria-pressed="false" title="附近机位  P" aria-label="附近机位"><svg><use href="#i-pin"/></svg></button>
+        <button id="orbit" aria-pressed="false" title="缓慢环顾  空格" aria-label="缓慢环顾"><svg><use href="#i-orbit"/></svg></button>
+      </div>
+      <div id="metadata"><span id="fnumber">f 0388</span><i></i><span id="height">Z +93.84 m</span></div>
+    </footer>
+  </section>
+  <button id="show" aria-label="显示界面" title="显示界面  H"><svg><use href="#i-eye"/></svg></button>
+</main>
+<dialog id="gallery" class="panel">
+  <div class="bar">
+    <div><span class="eyebrow">LOCATION INDEX</span><h2>全部机位 <small>52</small></h2></div>
+    <button aria-label="关闭机位列表" data-close><svg><use href="#i-close"/></svg></button>
+  </div>
+  <div class="filters">
+    <div id="sections"></div>
+    <label><svg><use href="#i-search"/></svg><input id="find" type="search" placeholder="地名或机位号" aria-label="查找机位"></label>
+  </div>
+  <div id="gallerybody"></div>
+</dialog>
+<dialog id="plan" class="panel">
+  <div class="bar">
+    <div><span class="eyebrow">SITE PLAN</span><h2>取景地图</h2></div>
+    <div id="legend"><span>车站与高架</span><span>成府路街区</span><span>校园与园区</span></div>
+    <button aria-label="关闭地图" data-close><svg><use href="#i-close"/></svg></button>
+  </div>
+  <div id="mapviewport">
+    <canvas id="bigMap" tabindex="0" aria-label="点机位查看全景，拖动平移，滚轮缩放"></canvas>
+    <div id="pick"></div>
+    <span class="axis">N</span>
+    <div id="measure"><span></span><i></i></div>
+    <div id="maptools">
+      <button id="mapplus" aria-label="放大地图" title="放大"><svg><use href="#i-plus"/></svg></button>
+      <button id="mapminus" aria-label="缩小地图" title="缩小"><svg><use href="#i-minus"/></svg></button>
+      <button id="maphere" aria-label="定位当前机位" title="定位当前机位"><svg><use href="#i-coord"/></svg></button>
+      <button id="mapfit" aria-label="地图全览" title="地图全览"><svg><use href="#i-open"/></svg></button>
+    </div>
+    <div class="attribution">Blender 俯视渲染　·　地图数据 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a> contributors</div>
+  </div>
+  <div class="bar end"><span id="mapnote">选择圆点进入全景，选择数字放大一组相邻机位</span><span id="xy"></span></div>
+</dialog>
+<dialog id="info" class="panel">
+  <div class="bar"><div><span class="eyebrow">WUDAOKOU　/　360°</span><h2>取景说明</h2></div>
+   <button aria-label="关闭说明" data-close><svg><use href="#i-close"/></svg></button>
+  </div>
+  <section class="scroll">
+    <p>每张全景都从同一个 Blender 工程拍摄。拖动环顾四周，双击放大或复位。用地图选择附近机位，或从列表查找地名。点相机图标查看该机位按原镜头焦距拍摄的独立静帧。影片的小地图跟随摄影机移动。点「连续航线」可在同一时刻切到 R01，从优盛广场飞至清华东南门。点「正片」回到十二个镜头的剪辑。</p>
+    <div class="infoBox"><span id="metatitle"></span><span id="metapos"></span><span id="metaview"></span></div>
+    <p>机位编号与工程中的「取景 · Scout」相机对应。<b>F</b> 表示建议帧，<b>Z</b> 是相对成府路的高度。需要连续移动或更改时间时，请从 GitHub 下载并打开 <b>Wudaokou.blend</b>。</p>
+    <div class="hotkeys">
+      <p><kbd>← ↑ ↓ →</kbd> 环顾</p><p><kbd>＋ －</kbd> 缩放</p>
+      <p><kbd>[　]</kbd> 切换机位</p><p><kbd>空格</kbd> 自动转动</p>
+      <p><kbd>G</kbd> 机位列表</p><p><kbd>M</kbd> 地图</p>
+      <p><kbd>P</kbd> 附近机位</p><p><kbd>R</kbd> 复位</p>
+      <p><kbd>V</kbd> 播放影片</p><p><kbd>S</kbd> 原生静帧</p>
+      <p><kbd>H</kbd> 隐藏界面</p><p><kbd>F</kbd> 全屏</p>
+    </div>
+    <p class="fine"><a href="https://github.com/SpatiaOS/Wudaokou">GitHub</a>　·　<a href="https://github.com/SpatiaOS/Wudaokou/blob/main/PROMPT.md">原始提示词</a>　·　<a href="https://github.com/SpatiaOS/Wudaokou/releases/latest">工程与 4K 原片</a></p>
+    <p class="fine">地图朝北，覆盖东西 1,620 米、南北 1,470 米。距离按模型平面直线估算。车内机位按建议帧标注。各机位的光照和车流时间不同。部分外立面、庭院和店铺为估建，不能用于实地导航。</p>
+    <p class="fine">地图数据 © <a href="https://www.openstreetmap.org/copyright" rel="noreferrer" target="_blank">OpenStreetMap contributors</a>　·　ODbL 1.0<br>场景与图片 © SpatiaOS contributors · CC BY 4.0 · <a href="https://github.com/SpatiaOS/Wudaokou/blob/main/CREDITS.md">来源</a></p>
+  </section>
+</dialog>
+<dialog id="cinema" class="panel">
+ <div class="bar">
+  <div id="filmIdentity"><span class="eyebrow">WUDAOKOU　/　01′ 00″</span><h2>五道口 <small id="format">720p · 24 fps</small></h2></div>
+  <div id="takeSwitch" role="group" aria-label="切换影片，同步时间位置">
+    <button type="button" id="showFeature" aria-pressed="true" title="十二个镜头 · 切换时保留当前时间">正片</button>
+    <button type="button" id="showRoute" aria-pressed="false" title="从优盛广场到清华东南门 · 切换时保留当前时间">连续航线</button>
+  </div>
+  <button aria-label="关闭影片" data-close><svg><use href="#i-close"/></svg></button>
+ </div>
+ <div id="screening">
+  <div id="stage">
+    <video id="feature" controls playsinline preload="none" poster="views/film01.jpg" data-src="Wudaokou.mp4" data-route="AlongChengfu.mp4" aria-label="五道口，一分钟城市漫游"></video>
+    <p id="movieError" hidden>影片加载失败。请检查网络或从 GitHub 下载完整影片。</p>
+  </div>
+  <div id="shots">
+    <div id="framing"><h3 id="cut-title">五道口上空</h3><span id="lens"></span></div>
+    <div id="live"><canvas id="clipMap" aria-label="影片相机的运动方向和轨迹"></canvas><span class="axis">N</span><span id="travel" hidden></span></div>
+    <div id="coordinates"><b id="timecode"></b><span id="liveZ"></span></div>
+    <div class="attribution">© <a target="_blank" rel="noreferrer" href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</div>
+    <span id="adjacent">附近的全景机位</span>
+    <div id="nearby"></div>
+  </div>
+ </div>
+ <div id="reel" aria-label="按镜头跳转"></div>
+</dialog>
+<dialog id="native" class="panel">
+ <div class="bar">
+  <div><span class="eyebrow" id="still-number">STILLS　/　1600 × 900</span><h2 id="still-title">原机位静帧</h2></div>
+  <div class="still-buttons">
+   <a id="file" target="_blank" rel="noreferrer" title="在新窗口查看静帧">查看静帧 <svg><use href="#i-open"/></svg></a>
+   <button aria-label="关闭静帧" data-close><svg><use href="#i-close"/></svg></button>
+  </div>
+ </div>
+ <div id="mat"><img id="picture" alt="Blender 相机静帧"></div>
+ <div class="bar end"><span id="stillInfo"></span><span id="still-detail"></span></div>
+</dialog>
+<script src="ui/places.js"></script>
+<script src="ui/track.js"></script>
+<script src="ui/route.js"></script>
+<script src="ui/cinema.js"></script>
+<script src="ui/projection.js"></script>
+<script src="ui/plan.js"></script>
+<script src="ui/tour.js"></script>
+</body>
+</html>
