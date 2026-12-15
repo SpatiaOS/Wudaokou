@@ -1,6 +1,6 @@
 # Wudaokou · 五道口
 
-[中文](README_zh.md) · [Original prompt](PROMPT.md) · [Downloads](https://github.com/SpatiaOS/Wudaokou/releases) · [Rebuild guide](REPRODUCE.md) · [Credits](CREDITS.md)
+[中文](README_zh.md) · [Explore 52 panoramas](https://spatiaos.github.io/Wudaokou/#a03) · [Prompt](PROMPT.md) · [Making of (中文)](MAKING_OF.md) · [Download Blender scene](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/Wudaokou.blend) · [Shoot a frame](examples/README.md)
 
 ![Looking across Chengfu Road from above U-Center](images/frommap.jpg)
 
@@ -8,9 +8,22 @@
 
 One editable Blender city, two one-minute films. **Wudaokou** uses twelve cuts to follow the neighborhood from daylight into dusk. **Along Chengfu Road** takes a single camera about 976 metres from U-Center, under the railway and toward Tsinghua University. Both use the same streets, trains, traffic and light.
 
-| Leaving the station | Shops below Huaqing Jiayuan |
+| On a departing train | Shops below Huaqing Jiayuan |
 | --- | --- |
 | ![Train at Wudaokou](images/a14.jpg) | ![Storefronts](images/b08.jpg) |
+
+## Watch or download
+
+[Watch the twelve-shot film](https://spatiaos.github.io/Wudaokou/#a03/feature/1) · [Watch the continuous take](https://spatiaos.github.io/Wudaokou/#a03/route/1) · [Stand under the railway bridge](https://spatiaos.github.io/Wudaokou/#a03)
+
+| Download | Size | What you get |
+| --- | ---: | --- |
+| [Wudaokou.blend](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/Wudaokou.blend) | 403 MiB | Packed Blender 4.5.17 LTS scene with 65 cameras |
+| [SourceKit.zip](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/SourceKit.zip) | 192 MiB | Frozen production inputs, code, tests, credits and asset licenses |
+| [Wudaokou.mp4](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/Wudaokou.mp4) | 577 MiB | 4K, 24 fps, twelve shots, stereo mix and alternate city ambience |
+| [AlongChengfu.mp4](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/AlongChengfu.mp4) | 540 MiB | 4K, 24 fps, continuous camera flight |
+
+The web tour serves 720p previews and 4096 × 2048 panoramas. For a complete rebuild, use SourceKit.zip instead of GitHub’s automatically generated archive. [SHA-256 checksums](examples/RELEASE.sha256) · [Credits and sources](CREDITS.md)
 
 ## Start with a question
 

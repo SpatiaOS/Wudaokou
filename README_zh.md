@@ -1,6 +1,6 @@
 # 五道口 Wudaokou · 在 Blender 里重拍北京的一条街
 
-[复制原始提示词](PROMPT.md) · [看一次被住宅挡住的取景](#原点大厦去哪了) · [从哪里改起](#从哪里改起)
+[English](README.md) · [在线漫游](https://spatiaos.github.io/Wudaokou/#a03) · [原始提示词](PROMPT.md) · [制作手记](MAKING_OF.md) · [下载工程](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/Wudaokou.blend) · [取景示例](examples/README.md)
 
 ![从优盛广场上方望向五道口站，一列地铁横跨成府路](images/frommap.jpg)
 
@@ -10,9 +10,22 @@
 
 同一个 Blender 工程拍了两部 60 秒的 4K 短片。《五道口》用 12 个镜头，从白天拍到暮色。《沿成府路》只用一台相机，从优盛广场下降，穿过站桥，在中关村东路右转，飞到清华东南门前。全程约 976 米。
 
-| 从站台看列车驶离 | 从街上看华清嘉园底商 |
+| 从列车看站台 | 从街上看华清嘉园底商 |
 | --- | --- |
 | ![A14 站台](images/a14.jpg) | ![B08 底商](images/b08.jpg) |
+
+## 下载与观看
+
+[看 12 镜头正片](https://spatiaos.github.io/Wudaokou/#a03/feature/1) · [沿成府路一镜到底](https://spatiaos.github.io/Wudaokou/#a03/route/1) · [浏览 52 个全景机位](https://spatiaos.github.io/Wudaokou/#a03)
+
+| 下载 | 大小 | 用途 |
+| --- | ---: | --- |
+| [Wudaokou.blend](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/Wudaokou.blend) | 403 MiB | 直接用 Blender 4.5.17 LTS 打开，贴图与声音已内嵌 |
+| [SourceKit.zip](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/SourceKit.zip) | 192 MiB | 可离线重建的制作输入、源码、检查结果和素材许可 |
+| [《五道口》](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/Wudaokou.mp4) | 577 MiB | 3840 × 2160，24 fps，含混音和纯环境声轨 |
+| [《沿成府路》](https://github.com/SpatiaOS/Wudaokou/releases/download/v1.0.0/AlongChengfu.mp4) | 540 MiB | 3840 × 2160，24 fps，约 976 米连续飞行 |
+
+网页使用 720p 影片和 4096 × 2048 全景。GitHub 自动生成的源码压缩包不含全部制作输入。需要重建时，请下载上表的 SourceKit，解压后先在 Workshop 中执行 `python3 rebuild.py --only-check`。详见[制作指南](REPRODUCE.md)、[文件校验](examples/RELEASE.sha256)和[分项许可](LICENSES.md)。
 
 ## 原点大厦去哪了
 
@@ -33,3 +46,5 @@
 重点建模区约 2.38 平方千米。楼体背面、室内与远景有简化，店铺、车流和光线取自不同时间或经过艺术处理。欢迎指出你熟悉的街角有什么不同，附上机位、朝向和大致年份尤其有用。
 
 地图数据 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)，按 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) 提供。场景仅供创作与取景参考，不用于测绘或导航。
+
+原创代码采用 GPL-3.0-or-later，原创美术及影片采用 CC BY 4.0。第三方资源详见[来源](CREDITS.md)。
