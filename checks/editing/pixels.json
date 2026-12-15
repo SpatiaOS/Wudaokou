@@ -1,0 +1,204 @@
+{
+  "renderer": "Cycles CPU, 8 samples, adaptive minimum 6, threshold 0.009, full compositor, denoise, motion blur",
+  "decode": "rgb48be",
+  "results": [
+    {
+      "frame": 316,
+      "camera": "film",
+      "pixels": 8294400,
+      "size": [
+        3840,
+        2160
+      ],
+      "production_file": "5a2069f3d63d743d7d9076b7dca57ad42b6a924c151a241caf39bba311765691",
+      "editable_file": "eb555d900286b577d761e88179bbfee1393b0c930b47a6c3313705b63c1cd44d",
+      "pixel_sha256": "b143511e3c47c2d7c6649c02aac6377de3808bb135423e3f1d7287f7ae0ddadc",
+      "absolute_differences": 0
+    },
+    {
+      "frame": 1286,
+      "camera": "film",
+      "pixels": 8294400,
+      "size": [
+        3840,
+        2160
+      ],
+      "production_file": "5bca1af22cecde2534eb51cdeacd91eb379a82c8427848ca454b9044441d80ca",
+      "editable_file": "8f13413c05684f1f2376f6d1a6ce9dffda16e934b0153e02f1e82f081a1c240a",
+      "pixel_sha256": "e56085f177f522748105ef966ea650b6376111b3532c74ee192c2194f4733c42",
+      "absolute_differences": 0
+    },
+    {
+      "frame": 1,
+      "camera": "film",
+      "pixels": 1154192,
+      "size": [
+        1432,
+        806
+      ],
+      "production_file": "b1380127510fe398471ecf23d0a61dc11af5c9aac22c8668f750ad4b16d54c10",
+      "editable_file": "344c0185ee6b2e5306b8a1c8c3233c92d91b96caeef3ff0e003c8c620f11e851",
+      "pixel_sha256": "22b4ac71192b5486acb53e2fb5ae4730f2c5cede3043f1a250e41697a4b4f02d",
+      "absolute_differences": 0
+    },
+    {
+      "frame": 222,
+      "camera": "film",
+      "pixels": 1154192,
+      "size": [
+        1432,
+        806
+      ],
+      "production_file": "37e1a576a816ddec2ea9b9473afe0966adc8a338e90719412689dece629be7c6",
+      "editable_file": "ec171237ac114cf405a0fbf22dd17161a566999f00c3203d4d6e20da8362c914",
+      "pixel_sha256": "884c10311984e0c4893a1a12a47d3ebcc1f78397b8acf02d47844ff4d14bb94d",
+      "absolute_differences": 0
+    },
+    {
+      "frame": 498,
+      "camera": "film",
+      "pixels": 1154192,
+      "size": [
+        1432,
+        806
+      ],
+      "production_file": "a042388298543ed3148f160549be8aa234e4ba58e109513f19395afbe829c680",
+      "editable_file": "a527ded1ca6c701bc82dfa9664f2c37cc0a040d53f6593a3a03b69b530763b9f",
+      "pixel_sha256": "59ec76b4ddf8594aea8a5d5adeddf5d02d27f402eea3e27037987a1cd0f5105b",
+      "absolute_differences": 0
+    },
+    {
+      "frame": 601,
+      "camera": "film",
+      "pixels": 1154192,
+      "size": [
+        1432,
+        806
+      ],
+      "production_file": "b63a689db52e4511c50f4e39de5d91bfdd66f7051c9ed6a89027aaf0306845d0",
+      "editable_file": "c34edb40c3894967b78139b991a0d6c356b4868f16d04909be796db60856590b",
+      "pixel_sha256": "cd033f9b3e4a35c5977340b97d11698447d300c75e6bb22ff03e5574240ea8e4",
+      "absolute_differences": 0
+    },
+    {
+      "frame": 686,
+      "camera": "film",
+      "pixels": 1154192,
+      "size": [
+        1432,
+        806
+      ],
+      "production_file": "8a072ba4e035516295533e1725e736e091449967eb1c9b8f008d6595e47e252f",
+      "editable_file": "461339d2135fb9534ccaf0ec19e3a2a96827bad26dff66882b53b8704c1260d7",
+      "pixel_sha256": "b025160c7257714de40e54ac5459776847dd129f90d5584a0c8648ffcde6b131",
+      "absolute_differences": 0
+    },
+    {
+      "frame": 855,
+      "camera": "film",
+      "pixels": 1154192,
+      "size": [
+        1432,
+        806
+      ],
+      "production_file": "6fb99e176eaa94abf135cc7daeadf1316c413b9a066668728f6fee8e8dd2f36f",
+      "editable_file": "fd187304ae55fd1a06201413bf109270ad29f5bd220ad15ddcbec19c73625da5",
+      "pixel_sha256": "48dda4e46e82d8a6228a93ed4ebef0dd704a41ab6aed0255b74363c0dd5ddd9e",
+      "absolute_differences": 0
+    },
+    {
+      "frame": 918,
+      "camera": "film",
+      "pixels": 1154192,
+      "size": [
+        1432,
+        806
+      ],
+      "production_file": "0300cae1bec21970434563383f16e1ca30c2fb68230e684597b58cd9d8365613",
+      "editable_file": "99fb8646508bd1d1cecc66dcacae8d1b68462e91d12f3ca0475f75aaa884c3ed",
+      "pixel_sha256": "5501ab99c3e73777bad6b6f0fa276dbc984abe3ebd70b7d72d5cbc5b0e3d6f0d",
+      "absolute_differences": 0
+    },
+    {
+      "frame": 1046,
+      "camera": "film",
+      "pixels": 1154192,
+      "size": [
+        1432,
+        806
+      ],
+      "production_file": "c83df61f22058b1b6d7da6e40495940f1c924a70c1cae55bfd8e972fa8229334",
+      "editable_file": "2d327fa5324c0bdc51e352895fd73ccd70fdd69e3ad3555e633ba8c127643dd3",
+      "pixel_sha256": "65e84cabc3d021b89ae823cef5692d657f032ae6c7ab152b9fc9a5634b0222dd",
+      "absolute_differences": 0
+    },
+    {
+      "frame": 1166,
+      "camera": "film",
+      "pixels": 1154192,
+      "size": [
+        1432,
+        806
+      ],
+      "production_file": "c35da7b5a4324806a71feee0c3313c3ead09350c589db63f94f65351d08c78d4",
+      "editable_file": "3f619e2511932984601c688fe2924b3b631acd123bb63086d4d6ddbc601c9e7a",
+      "pixel_sha256": "367a21479c31bf6dd79309fd82f4c6552f153d3364a0a28c71627ab5be148a27",
+      "absolute_differences": 0
+    },
+    {
+      "frame": 1440,
+      "camera": "film",
+      "pixels": 1154192,
+      "size": [
+        1432,
+        806
+      ],
+      "production_file": "0789dc9ce9f6a16fa30f70bbf7688e86f9042f124847b815fe53f01a02b52b9b",
+      "editable_file": "775b8a8e038709126d32ddee85c374d92e5773a1fd78df4d923fbe65646efc03",
+      "pixel_sha256": "5b0c08f1fb478ca7842b8f7cca4a9393a414b281891528753cf8cc6c00ea83d9",
+      "absolute_differences": 0
+    },
+    {
+      "frame": 265,
+      "camera": "R01",
+      "pixels": 1527696,
+      "size": [
+        1648,
+        927
+      ],
+      "production_file": "1d0e1c2dfa36df8957fb4a398613c30f93ad0881692dd81d6cf3cdee04e9dc44",
+      "editable_file": "e067191fcedef98cfd340849ec4a22b9b2aa2b27a2caa04856dc17f44721bc5e",
+      "pixel_sha256": "2364d1d1415dc5428d97142c8fa4488407801e060c92911d6ad2abf5b78acfc7",
+      "absolute_differences": 0
+    },
+    {
+      "frame": 935,
+      "camera": "R01",
+      "pixels": 1527696,
+      "size": [
+        1648,
+        927
+      ],
+      "production_file": "b5adf31f8df9554b509ddf89a4d43cf7b49d9ff594442d0926efe691a8cb16c9",
+      "editable_file": "dbc6b77f8d9a13e007382982045ff3ec6040fee8d99f0746fddc85378eb21b00",
+      "pixel_sha256": "66345977f26f264259f9022ebd948637d795fc98233306ebf6f473e98334af1b",
+      "absolute_differences": 0
+    },
+    {
+      "frame": 1435,
+      "camera": "R01",
+      "pixels": 1527696,
+      "size": [
+        1648,
+        927
+      ],
+      "production_file": "1920b409fe3c15843dc58ab7b31b5854d738aa455e8261128064b10548d4957d",
+      "editable_file": "316a895b6bd1edd4d7db520fea6d9aa7f1d360c183a4fe9a98304949f051b8c0",
+      "pixel_sha256": "7b805a787bc5692d06e78a112c1beac201649000510c8d5b7a3a00bba8c9c566",
+      "absolute_differences": 0
+    }
+  ],
+  "production": "1f0df6bdfb3c8442bf27d3e999132e3f302c12faf7b2b583792aa2db71d65a52",
+  "editable": "405bb86749c79610e0429462c6b4ba4cde0a8439d494f2a0ca465ed97d21e381",
+  "pixels_checked": 32713808
+}

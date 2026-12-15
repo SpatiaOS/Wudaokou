@@ -1,0 +1,44 @@
+{
+ "car": {
+  "tested": 3496,
+  "above_65mm": 0,
+  "above_181mm": 0,
+  "samples": []
+ },
+ "bike": {
+  "tested": 1172,
+  "above_65mm": 0,
+  "above_181mm": 0,
+  "samples": []
+ },
+ "成府路": {
+  "tested": 13524,
+  "above_46mm": 0,
+  "samples": []
+ },
+ "中关村东路": {
+  "tested": 4940,
+  "above_46mm": 0,
+  "samples": []
+ },
+ "双清路": {
+  "tested": 2188,
+  "above_46mm": 0,
+  "samples": []
+ },
+ "荷清路": {
+  "tested": 3340,
+  "above_46mm": 0,
+  "samples": []
+ },
+ "财经东路": {
+  "tested": 2176,
+  "above_46mm": 0,
+  "samples": []
+ },
+ "王庄路": {
+  "tested": 6116,
+  "above_46mm": 0,
+  "samples": []
+ }
+}

@@ -1,0 +1,252 @@
+{
+  "blender": "4.5.17 LTS",
+  "scenes": 1,
+  "cameras": 65,
+  "objects": 4463,
+  "meshes": 1576,
+  "materials": 791,
+  "lights": 1271,
+  "unique_mesh_faces": 8671523,
+  "libraries": [],
+  "packed_images": 103,
+  "unpacked_images": [],
+  "videos_or_sequences": [],
+  "external_modifiers": [],
+  "sound": [
+    [
+      "BeforeTheChange.wav",
+      true
+    ],
+    [
+      "City.wav",
+      true
+    ]
+  ],
+  "frame_range": [
+    1,
+    1440
+  ],
+  "fps": 24,
+  "size": [
+    3840,
+    2160
+  ],
+  "animated_visibility": [],
+  "native_marker_cuts": [
+    {
+      "frame": 1,
+      "active": "01   五道口上空  /  Wudaokou",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 157,
+      "active": "02   十三号线  /  Southbound",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 276,
+      "active": "03   成府路  /  Chengfu Road",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 444,
+      "active": "04   五道口购物中心  /  U-Center",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 556,
+      "active": "05   华清嘉园  /  Huaqing",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 677,
+      "active": "06   清华科技园  /  TusPark",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 788,
+      "active": "07   双清路  /  Shuangqing Road",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 880,
+      "active": "08   清华大学  /  Southeast gate",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 972,
+      "active": "09   落日  /  Late sun",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 1092,
+      "active": "10   驶向上地  /  Northbound",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 1224,
+      "active": "11   胜算之门  /  The portal",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 1320,
+      "active": "12   原点大厦  /  Blue hour",
+      "bound": true,
+      "error": 0.0
+    }
+  ],
+  "camera_check": {
+    "range_m": 2.5,
+    "samples": 1440,
+    "mesh_groups": 2448,
+    "animated_mesh_objects": 740,
+    "static_mesh_placements": 264961,
+    "queries": 23813,
+    "closest": {
+      "01_0": {
+        "sample": "01_0_0001",
+        "frame": 1,
+        "distance_m": 2.5,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "02_0": {
+        "sample": "02_0_0230",
+        "frame": 230,
+        "distance_m": 1.3197,
+        "object": "13.11 · 北行站台 / Northbound",
+        "near": [
+          57.3339,
+          21.7749,
+          8.4437
+        ]
+      },
+      "03_0": {
+        "sample": "03_0_0443",
+        "frame": 443,
+        "distance_m": 1.699,
+        "object": "成府路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          84.0,
+          -45.4772,
+          0.0
+        ]
+      },
+      "04_0": {
+        "sample": "04_0_0444",
+        "frame": 444,
+        "distance_m": 2.5,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "05_0": {
+        "sample": "05_0_0568",
+        "frame": 568,
+        "distance_m": 1.0707,
+        "object": "分类废物箱  /  Recycling 1",
+        "near": [
+          -127.2485,
+          -74.9825,
+          1.2525
+        ]
+      },
+      "06_0": {
+        "sample": "06_0_0677",
+        "frame": 677,
+        "distance_m": 2.5,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "07_0": {
+        "sample": "07_0_0879",
+        "frame": 879,
+        "distance_m": 2.183,
+        "object": "双清路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          -263.01,
+          329.455,
+          0.0
+        ]
+      },
+      "08_0": {
+        "sample": "08_0_0971",
+        "frame": 971,
+        "distance_m": 1.4077,
+        "object": "清华东南门  21  /  granite stone, calligraphic ink & flowe",
+        "near": [
+          -375.084,
+          317.3256,
+          0.166
+        ]
+      },
+      "09_0": {
+        "sample": "09_0_1038",
+        "frame": 1038,
+        "distance_m": 1.6568,
+        "object": "13.09 · 成府路跨街梁 / Chengfu Road span",
+        "near": [
+          39.3696,
+          -40.078,
+          4.014
+        ]
+      },
+      "10_0": {
+        "sample": "10_0_1092",
+        "frame": 1092,
+        "distance_m": 2.5,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "11_0": {
+        "sample": "11_0_1224",
+        "frame": 1224,
+        "distance_m": 1.1118,
+        "object": "电动自行车  /  0.001",
+        "near": [
+          -343.9519,
+          -19.7186,
+          1.4129
+        ]
+      },
+      "12_0": {
+        "sample": "12_0_1320",
+        "frame": 1320,
+        "distance_m": 2.5,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "under_60cm": []
+  }
+}

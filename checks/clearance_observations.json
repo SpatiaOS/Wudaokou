@@ -1,0 +1,439 @@
+{
+  "blender": "4.5.17 LTS",
+  "scenes": 1,
+  "cameras": 65,
+  "objects": 4463,
+  "meshes": 1576,
+  "materials": 791,
+  "lights": 1271,
+  "unique_mesh_faces": 8671523,
+  "libraries": [],
+  "packed_images": 103,
+  "unpacked_images": [],
+  "videos_or_sequences": [],
+  "external_modifiers": [],
+  "sound": [
+    [
+      "BeforeTheChange.wav",
+      true
+    ],
+    [
+      "City.wav",
+      true
+    ]
+  ],
+  "frame_range": [
+    1,
+    1440
+  ],
+  "fps": 24,
+  "size": [
+    3840,
+    2160
+  ],
+  "animated_visibility": [],
+  "native_marker_cuts": [
+    {
+      "frame": 1,
+      "active": "01   五道口上空  /  Wudaokou",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 157,
+      "active": "02   十三号线  /  Southbound",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 276,
+      "active": "03   成府路  /  Chengfu Road",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 444,
+      "active": "04   五道口购物中心  /  U-Center",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 556,
+      "active": "05   华清嘉园  /  Huaqing",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 677,
+      "active": "06   清华科技园  /  TusPark",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 788,
+      "active": "07   双清路  /  Shuangqing Road",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 880,
+      "active": "08   清华大学  /  Southeast gate",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 972,
+      "active": "09   落日  /  Late sun",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 1092,
+      "active": "10   驶向上地  /  Northbound",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 1224,
+      "active": "11   胜算之门  /  The portal",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 1320,
+      "active": "12   原点大厦  /  Blue hour",
+      "bound": true,
+      "error": 0.0
+    }
+  ],
+  "camera_check": {
+    "range_m": 2.5,
+    "samples": 29,
+    "mesh_groups": 2448,
+    "animated_mesh_objects": 740,
+    "static_mesh_placements": 264961,
+    "queries": 664,
+    "closest": {
+      "p01": {
+        "sample": "p01",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "成府路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          110.6642,
+          -40.5427,
+          0.0
+        ]
+      },
+      "p02": {
+        "sample": "p02",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "成府路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          15.8513,
+          -41.9901,
+          0.0
+        ]
+      },
+      "p03": {
+        "sample": "p03",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "成府路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          110.6642,
+          -40.5427,
+          0.0
+        ]
+      },
+      "p04": {
+        "sample": "p04",
+        "frame": 259,
+        "distance_m": 2.3198,
+        "object": "成府路   /   主车道",
+        "near": [
+          -140.0071,
+          -59.5796,
+          0.006
+        ]
+      },
+      "p05": {
+        "sample": "p05",
+        "frame": 259,
+        "distance_m": 1.436,
+        "object": "东南门  20  /  campus approach and split access lanes",
+        "near": [
+          -387.6,
+          302.1,
+          0.014
+        ]
+      },
+      "p06": {
+        "sample": "p06",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "双清路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          -218.4949,
+          376.3628,
+          0.0
+        ]
+      },
+      "p07": {
+        "sample": "p07",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "成府路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          -97.2887,
+          -58.0325,
+          0.0
+        ]
+      },
+      "p08": {
+        "sample": "p08",
+        "frame": 259,
+        "distance_m": 1.6854,
+        "object": "京式白色护栏  /  Loop panel",
+        "near": [
+          -192.7651,
+          -58.746,
+          1.15
+        ]
+      },
+      "p09": {
+        "sample": "p09",
+        "frame": 259,
+        "distance_m": 2.3198,
+        "object": "成府路   /   主车道",
+        "near": [
+          -140.0071,
+          -59.5796,
+          0.006
+        ]
+      },
+      "p10": {
+        "sample": "p10",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "成府路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          -154.6734,
+          -48.9907,
+          0.0
+        ]
+      },
+      "p11": {
+        "sample": "p11",
+        "frame": 259,
+        "distance_m": 1.5762,
+        "object": "京式白色护栏  /  Loop panel",
+        "near": [
+          -575.9752,
+          -75.0703,
+          1.15
+        ]
+      },
+      "p12": {
+        "sample": "p12",
+        "frame": 259,
+        "distance_m": 0.9771,
+        "object": "限速限停  /  none.007",
+        "near": [
+          -383.8879,
+          -26.7917,
+          2.8225
+        ]
+      },
+      "p13": {
+        "sample": "p13",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "中关村东路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          -365.626,
+          214.7323,
+          0.0
+        ]
+      },
+      "p14": {
+        "sample": "p14",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "中关村东路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          -379.8055,
+          144.9386,
+          0.0
+        ]
+      },
+      "p15": {
+        "sample": "p15",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "双清路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          -270.3397,
+          318.7133,
+          0.0
+        ]
+      },
+      "p16": {
+        "sample": "p16",
+        "frame": 259,
+        "distance_m": 1.436,
+        "object": "东南门  20  /  campus approach and split access lanes",
+        "near": [
+          -381.1875,
+          342.7044,
+          0.014
+        ]
+      },
+      "p17": {
+        "sample": "p17",
+        "frame": 259,
+        "distance_m": 1.8704,
+        "object": "沿街冬青绿篱  /  Ligustrum 1",
+        "near": [
+          -304.0385,
+          -74.0408,
+          0.738
+        ]
+      },
+      "p18": {
+        "sample": "p18",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "车行 / Pavement",
+        "near": [
+          -231.6588,
+          -131.5309,
+          0.0
+        ]
+      },
+      "p19": {
+        "sample": "p19",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "成府路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          -78.6137,
+          -45.7838,
+          0.0
+        ]
+      },
+      "p20": {
+        "sample": "p20",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "财经东路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          -14.7822,
+          -99.8965,
+          0.0
+        ]
+      },
+      "p21": {
+        "sample": "p21",
+        "frame": 259,
+        "distance_m": 1.9868,
+        "object": "沿街冬青绿篱  /  Ligustrum 3",
+        "near": [
+          -630.1243,
+          -69.9954,
+          0.6739
+        ]
+      },
+      "p22": {
+        "sample": "p22",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "中关村东路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          -360.3473,
+          39.3611,
+          0.0
+        ]
+      },
+      "p23": {
+        "sample": "p23",
+        "frame": 259,
+        "distance_m": 2.3144,
+        "object": "荷清路   /   主车道",
+        "near": [
+          6.8927,
+          83.9937,
+          0.006
+        ]
+      },
+      "p24": {
+        "sample": "p24",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "双清路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          -233.618,
+          358.17,
+          0.0
+        ]
+      },
+      "p25": {
+        "sample": "p25",
+        "frame": 259,
+        "distance_m": 2.3177,
+        "object": "成府路   /   主车道",
+        "near": [
+          198.02,
+          -35.6369,
+          0.0023
+        ]
+      },
+      "p26": {
+        "sample": "p26",
+        "frame": 259,
+        "distance_m": 1.7377,
+        "object": "京式白色护栏  /  Loop panel",
+        "near": [
+          -302.3373,
+          284.7496,
+          1.0605
+        ]
+      },
+      "p27": {
+        "sample": "p27",
+        "frame": 259,
+        "distance_m": 2.3198,
+        "object": "成府路   /   主车道",
+        "near": [
+          -140.0071,
+          -59.5796,
+          0.006
+        ]
+      },
+      "p28": {
+        "sample": "p28",
+        "frame": 259,
+        "distance_m": 2.32,
+        "object": "成府路 · 车辙沥青  /  Rolled surface",
+        "near": [
+          265.977,
+          -35.7945,
+          0.0
+        ]
+      },
+      "p29": {
+        "sample": "p29",
+        "frame": 1418,
+        "distance_m": 2.2292,
+        "object": "红墙住宅 · 立面与层板  /  Corner apartments",
+        "near": [
+          -398.2372,
+          -102.2819,
+          43.8015
+        ]
+      }
+    },
+    "under_60cm": []
+  }
+}

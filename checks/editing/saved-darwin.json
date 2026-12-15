@@ -1,0 +1,157 @@
+{
+  "version": "4.5.17 LTS",
+  "sha256": "405bb86749c79610e0429462c6b4ba4cde0a8439d494f2a0ca465ed97d21e381",
+  "platform": "darwin",
+  "saves": [
+    {
+      "phase": "scene.new LINK_COPY",
+      "bytes": 428910936,
+      "scenes": {
+        "五道口  ·  Wudaokou": {
+          "groups": [
+            "像场  /  Image circle",
+            "感光曲线  /  Shadow rolloff"
+          ],
+          "objects": 4463,
+          "markers": 12,
+          "strips": 2
+        },
+        "五道口  ·  Wudaokou.001": {
+          "groups": [
+            "像场  /  Image circle",
+            "感光曲线  /  Shadow rolloff"
+          ],
+          "objects": 4463,
+          "markers": 12,
+          "strips": 0
+        }
+      }
+    },
+    {
+      "phase": "scene.copy",
+      "bytes": 428995621,
+      "scenes": {
+        "五道口  ·  Wudaokou": {
+          "groups": [
+            "像场  /  Image circle",
+            "感光曲线  /  Shadow rolloff"
+          ],
+          "objects": 4463,
+          "markers": 12,
+          "strips": 2
+        },
+        "五道口  ·  Wudaokou.001": {
+          "groups": [
+            "像场  /  Image circle",
+            "感光曲线  /  Shadow rolloff"
+          ],
+          "objects": 4463,
+          "markers": 12,
+          "strips": 0
+        },
+        "五道口  ·  Wudaokou.002": {
+          "groups": [
+            "像场  /  Image circle",
+            "感光曲线  /  Shadow rolloff"
+          ],
+          "objects": 4463,
+          "markers": 12,
+          "strips": 2
+        }
+      }
+    },
+    {
+      "phase": "new editable walk",
+      "bytes": 429051966,
+      "scenes": {
+        "五道口  ·  Wudaokou": {
+          "groups": [
+            "像场  /  Image circle",
+            "感光曲线  /  Shadow rolloff"
+          ],
+          "objects": 4463,
+          "markers": 12,
+          "strips": 2
+        },
+        "五道口  ·  Wudaokou.001": {
+          "groups": [
+            "像场  /  Image circle",
+            "感光曲线  /  Shadow rolloff"
+          ],
+          "objects": 4463,
+          "markers": 12,
+          "strips": 0
+        },
+        "五道口  ·  Wudaokou.002": {
+          "groups": [
+            "像场  /  Image circle",
+            "感光曲线  /  Shadow rolloff"
+          ],
+          "objects": 4463,
+          "markers": 12,
+          "strips": 2
+        },
+        "五道口   /   自由拍摄": {
+          "groups": [
+            "像场  /  Image circle.001",
+            "感光曲线  /  Shadow rolloff.001"
+          ],
+          "objects": 4464,
+          "markers": 0,
+          "strips": 0
+        }
+      }
+    },
+    {
+      "phase": "walk LINK_COPY",
+      "bytes": 429108329,
+      "scenes": {
+        "五道口  ·  Wudaokou": {
+          "groups": [
+            "像场  /  Image circle",
+            "感光曲线  /  Shadow rolloff"
+          ],
+          "objects": 4463,
+          "markers": 12,
+          "strips": 2
+        },
+        "五道口  ·  Wudaokou.001": {
+          "groups": [
+            "像场  /  Image circle",
+            "感光曲线  /  Shadow rolloff"
+          ],
+          "objects": 4463,
+          "markers": 12,
+          "strips": 0
+        },
+        "五道口  ·  Wudaokou.002": {
+          "groups": [
+            "像场  /  Image circle",
+            "感光曲线  /  Shadow rolloff"
+          ],
+          "objects": 4463,
+          "markers": 12,
+          "strips": 2
+        },
+        "五道口   /   自由拍摄": {
+          "groups": [
+            "像场  /  Image circle.001",
+            "感光曲线  /  Shadow rolloff.001"
+          ],
+          "objects": 4464,
+          "markers": 0,
+          "strips": 0
+        },
+        "五道口   /   自由拍摄.001": {
+          "groups": [
+            "像场  /  Image circle.001",
+            "感光曲线  /  Shadow rolloff.001"
+          ],
+          "objects": 4464,
+          "markers": 0,
+          "strips": 0
+        }
+      }
+    }
+  ]
+}

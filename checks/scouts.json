@@ -1,0 +1,698 @@
+{
+  "blender": "4.5.17 LTS",
+  "scenes": 1,
+  "cameras": 65,
+  "objects": 4463,
+  "meshes": 1576,
+  "materials": 791,
+  "lights": 1271,
+  "unique_mesh_faces": 8671523,
+  "libraries": [],
+  "packed_images": 103,
+  "unpacked_images": [],
+  "videos_or_sequences": [],
+  "external_modifiers": [],
+  "sound": [
+    [
+      "BeforeTheChange.wav",
+      true
+    ],
+    [
+      "City.wav",
+      true
+    ]
+  ],
+  "frame_range": [
+    1,
+    1440
+  ],
+  "fps": 24,
+  "size": [
+    3840,
+    2160
+  ],
+  "animated_visibility": [],
+  "native_marker_cuts": [
+    {
+      "frame": 1,
+      "active": "01   五道口上空  /  Wudaokou",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 157,
+      "active": "02   十三号线  /  Southbound",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 276,
+      "active": "03   成府路  /  Chengfu Road",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 444,
+      "active": "04   五道口购物中心  /  U-Center",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 556,
+      "active": "05   华清嘉园  /  Huaqing",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 677,
+      "active": "06   清华科技园  /  TusPark",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 788,
+      "active": "07   双清路  /  Shuangqing Road",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 880,
+      "active": "08   清华大学  /  Southeast gate",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 972,
+      "active": "09   落日  /  Late sun",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 1092,
+      "active": "10   驶向上地  /  Northbound",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 1224,
+      "active": "11   胜算之门  /  The portal",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 1320,
+      "active": "12   原点大厦  /  Blue hour",
+      "bound": true,
+      "error": 0.0
+    }
+  ],
+  "camera_check": {
+    "range_m": 2.15,
+    "samples": 52,
+    "mesh_groups": 2448,
+    "animated_mesh_objects": 740,
+    "static_mesh_placements": 264961,
+    "queries": 989,
+    "closest": {
+      "a01": {
+        "sample": "a01",
+        "frame": 388,
+        "distance_m": 2.15,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "a02": {
+        "sample": "a02",
+        "frame": 794,
+        "distance_m": 1.685,
+        "object": "人行道 / Pavement slabs",
+        "near": [
+          32.1933,
+          -29.0087,
+          0.145
+        ]
+      },
+      "a03": {
+        "sample": "a03",
+        "frame": 504,
+        "distance_m": 1.703,
+        "object": "站西北 · 街角小亭和东源停车场",
+        "near": [
+          18.47,
+          -28.14,
+          0.142
+        ]
+      },
+      "a04": {
+        "sample": "a04",
+        "frame": 1066,
+        "distance_m": 1.865,
+        "object": "街区基面  /  Level datum",
+        "near": [
+          22.8101,
+          -65.8799,
+          -0.02
+        ]
+      },
+      "a05": {
+        "sample": "a05",
+        "frame": 419,
+        "distance_m": 1.587,
+        "object": "13.10 · A · 北端厅 / Concourse",
+        "near": [
+          54.81,
+          -22.9172,
+          2.5865
+        ]
+      },
+      "a06": {
+        "sample": "a06",
+        "frame": 671,
+        "distance_m": 1.3089,
+        "object": "13.11 · 北行站台 / Northbound",
+        "near": [
+          62.9323,
+          -42.9327,
+          9.213
+        ]
+      },
+      "a07": {
+        "sample": "a07",
+        "frame": 811,
+        "distance_m": 0.648,
+        "object": "13 001 · 03 车体",
+        "near": [
+          54.3775,
+          -64.1181,
+          9.116
+        ]
+      },
+      "a08": {
+        "sample": "a08",
+        "frame": 1183,
+        "distance_m": 2.15,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "a09": {
+        "sample": "a09",
+        "frame": 933,
+        "distance_m": 2.15,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "a10": {
+        "sample": "a10",
+        "frame": 1231,
+        "distance_m": 1.5065,
+        "object": "13.11 · 南行站台 / Southbound",
+        "near": [
+          54.0051,
+          -106.4907,
+          8.8105
+        ]
+      },
+      "a11": {
+        "sample": "a11",
+        "frame": 386,
+        "distance_m": 1.7,
+        "object": "13.17 · 京张铁路记忆广场、园路 / Garden paths",
+        "near": [
+          46.61,
+          245.09,
+          0.145
+        ]
+      },
+      "a12": {
+        "sample": "a12",
+        "frame": 1110,
+        "distance_m": 2.15,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "a13": {
+        "sample": "a13",
+        "frame": 1141,
+        "distance_m": 1.2053,
+        "object": "信号灯与标牌 / Gantries",
+        "near": [
+          82.6255,
+          -29.9962,
+          1.8441
+        ]
+      },
+      "a14": {
+        "sample": "a14",
+        "frame": 1368,
+        "distance_m": 0.4831,
+        "object": "13 006 · 04 车体",
+        "near": [
+          53.9153,
+          59.0685,
+          8.56
+        ]
+      },
+      "b01": {
+        "sample": "b01",
+        "frame": 328,
+        "distance_m": 1.665,
+        "object": "13.17 · 京张铁路记忆广场、园路 / Garden paths",
+        "near": [
+          80.55,
+          -68.16,
+          0.145
+        ]
+      },
+      "b02": {
+        "sample": "b02",
+        "frame": 1089,
+        "distance_m": 1.6911,
+        "object": "PAGEONE · 西街前庭",
+        "near": [
+          113.3526,
+          -77.5143,
+          0.1665
+        ]
+      },
+      "b03": {
+        "sample": "b03",
+        "frame": 527,
+        "distance_m": 1.652,
+        "object": "西街 · 书店和优盛广场衔接铺装",
+        "near": [
+          140.66,
+          -74.12,
+          0.16
+        ]
+      },
+      "b04": {
+        "sample": "b04",
+        "frame": 1202,
+        "distance_m": 1.685,
+        "object": "西街 · 书店和优盛广场衔接铺装",
+        "near": [
+          235.65,
+          -75.4,
+          0.16
+        ]
+      },
+      "b05": {
+        "sample": "b05",
+        "frame": 708,
+        "distance_m": 1.7,
+        "object": "13.17 · 京张铁路记忆广场、园路 / Garden paths",
+        "near": [
+          97.36,
+          -61.56,
+          0.145
+        ]
+      },
+      "b06": {
+        "sample": "b06",
+        "frame": 438,
+        "distance_m": 1.7081,
+        "object": "人行道 / Pavement slabs",
+        "near": [
+          259.1295,
+          -56.8511,
+          0.145
+        ]
+      },
+      "b07": {
+        "sample": "b07",
+        "frame": 842,
+        "distance_m": 1.853,
+        "object": "华清嘉园 · 北门与沿街人行铺装",
+        "near": [
+          -35.667,
+          -70.11,
+          -0.007
+        ]
+      },
+      "b08": {
+        "sample": "b08",
+        "frame": 917,
+        "distance_m": 1.819,
+        "object": "步道 / Paths",
+        "near": [
+          -112.27,
+          -76.96,
+          -0.007
+        ]
+      },
+      "b09": {
+        "sample": "b09",
+        "frame": 724,
+        "distance_m": 1.7,
+        "object": "人行道 / Pavement slabs",
+        "near": [
+          -179.8,
+          -77.21,
+          0.145
+        ]
+      },
+      "b10": {
+        "sample": "b10",
+        "frame": 462,
+        "distance_m": 1.883,
+        "object": "华清嘉园 · 路面与小径  /  Garden walks",
+        "near": [
+          -147.8,
+          -155.3,
+          -0.006
+        ]
+      },
+      "b11": {
+        "sample": "b11",
+        "frame": 1072,
+        "distance_m": 1.7483,
+        "object": "路缘石 / Continuous kerbs",
+        "near": [
+          -4.5049,
+          -60.7347,
+          0.151
+        ]
+      },
+      "b12": {
+        "sample": "b12",
+        "frame": 706,
+        "distance_m": 1.728,
+        "object": "荷清路  02  /  后院和横楼",
+        "near": [
+          -4.5,
+          72.15,
+          0.117
+        ]
+      },
+      "b13": {
+        "sample": "b13",
+        "frame": 487,
+        "distance_m": 2.15,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "b14": {
+        "sample": "b14",
+        "frame": 1023,
+        "distance_m": 1.899,
+        "object": "人行道 / Pavement slabs",
+        "near": [
+          -58.7997,
+          -34.1501,
+          0.145
+        ]
+      },
+      "b15": {
+        "sample": "b15",
+        "frame": 768,
+        "distance_m": 1.816,
+        "object": "车行 / Pavement",
+        "near": [
+          -232.35,
+          -83.07,
+          0.0
+        ]
+      },
+      "b16": {
+        "sample": "b16",
+        "frame": 609,
+        "distance_m": 1.7699,
+        "object": "华清嘉园 · 内院长椅与健身器材",
+        "near": [
+          -169.5029,
+          -201.0381,
+          0.177
+        ]
+      },
+      "b17": {
+        "sample": "b17",
+        "frame": 1066,
+        "distance_m": 1.7,
+        "object": "人行道 / Pavement slabs",
+        "near": [
+          -329.3492,
+          -86.7201,
+          0.145
+        ]
+      },
+      "b18": {
+        "sample": "b18",
+        "frame": 869,
+        "distance_m": 0.9876,
+        "object": "银杏   /   04",
+        "near": [
+          -157.1688,
+          -40.6261,
+          2.8298
+        ]
+      },
+      "b19": {
+        "sample": "b19",
+        "frame": 526,
+        "distance_m": 1.698,
+        "object": "校园与运动场 / Athletics",
+        "near": [
+          -152.92,
+          -207.62,
+          -0.005
+        ]
+      },
+      "b20": {
+        "sample": "b20",
+        "frame": 431,
+        "distance_m": 2.15,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "c01": {
+        "sample": "c01",
+        "frame": 782,
+        "distance_m": 1.879,
+        "object": "街区基面  /  Level datum",
+        "near": [
+          -531.4224,
+          -46.5627,
+          -0.02
+        ]
+      },
+      "c02": {
+        "sample": "c02",
+        "frame": 807,
+        "distance_m": 1.761,
+        "object": "启迪科技大厦  11  /  双层基座与沿街商业",
+        "near": [
+          -536.6814,
+          0.6132,
+          8.876
+        ]
+      },
+      "c03": {
+        "sample": "c03",
+        "frame": 539,
+        "distance_m": 1.711,
+        "object": "阳光厅  13  /  sunken court and glass vault",
+        "near": [
+          -542.6875,
+          109.5918,
+          8.869
+        ]
+      },
+      "c04": {
+        "sample": "c04",
+        "frame": 1352,
+        "distance_m": 1.644,
+        "object": "原心广场  03  /  steps, lawns and flag court",
+        "near": [
+          -341.5189,
+          -24.8633,
+          0.165
+        ]
+      },
+      "c05": {
+        "sample": "c05",
+        "frame": 1393,
+        "distance_m": 1.339,
+        "object": "原心广场  03  /  steps, lawns and flag court",
+        "near": [
+          -315.1,
+          -3.56,
+          0.601
+        ]
+      },
+      "c06": {
+        "sample": "c06",
+        "frame": 884,
+        "distance_m": 1.7,
+        "object": "搜狐网络大厦  14  /  Sohu Internet Plaza",
+        "near": [
+          -437.24,
+          -34.05,
+          0.145
+        ]
+      },
+      "c07": {
+        "sample": "c07",
+        "frame": 1132,
+        "distance_m": 1.712,
+        "object": "08  京张旧线与车站公园",
+        "near": [
+          -442.36,
+          -186.0,
+          0.133
+        ]
+      },
+      "c08": {
+        "sample": "c08",
+        "frame": 666,
+        "distance_m": 1.845,
+        "object": "车行 / Pavement",
+        "near": [
+          -352.1,
+          162.49,
+          0.0
+        ]
+      },
+      "c09": {
+        "sample": "c09",
+        "frame": 948,
+        "distance_m": 1.5764,
+        "object": "清华东南门  21  /  granite stone, calligraphic ink & flowe",
+        "near": [
+          -373.4671,
+          314.83,
+          0.494
+        ]
+      },
+      "c10": {
+        "sample": "c10",
+        "frame": 859,
+        "distance_m": 1.845,
+        "object": "车行 / Pavement",
+        "near": [
+          -240.45,
+          333.8,
+          0.0
+        ]
+      },
+      "c11": {
+        "sample": "c11",
+        "frame": 491,
+        "distance_m": 2.15,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "c12": {
+        "sample": "c12",
+        "frame": 1416,
+        "distance_m": 2.15,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "c13": {
+        "sample": "c13",
+        "frame": 813,
+        "distance_m": 2.15,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "c14": {
+        "sample": "c14",
+        "frame": 568,
+        "distance_m": 1.789,
+        "object": "原心广场  03  /  steps, lawns and flag court",
+        "near": [
+          -338.41,
+          8.53,
+          0.165
+        ]
+      },
+      "c15": {
+        "sample": "c15",
+        "frame": 1326,
+        "distance_m": 1.6378,
+        "object": "车止石柱  /  Bollard",
+        "near": [
+          -390.4468,
+          -86.073,
+          0.815
+        ]
+      },
+      "c16": {
+        "sample": "c16",
+        "frame": 1390,
+        "distance_m": 2.15,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "c17": {
+        "sample": "c17",
+        "frame": 1287,
+        "distance_m": 1.671,
+        "object": "星光大道  06  /  east return, arcade & kiosks",
+        "near": [
+          -226.45,
+          36.4901,
+          0.142
+        ]
+      },
+      "c18": {
+        "sample": "c18",
+        "frame": 620,
+        "distance_m": 1.823,
+        "object": "东南门  20  /  campus approach and split access lanes",
+        "near": [
+          -377.68,
+          373.81,
+          0.014
+        ]
+      }
+    },
+    "under_60cm": [
+      [
+        "a14",
+        0.4831,
+        "13 006 · 04 车体"
+      ]
+    ]
+  }
+}

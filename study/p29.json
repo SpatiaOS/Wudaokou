@@ -1,0 +1,330 @@
+{
+  "camera": {
+    "name": "p29",
+    "eye": [
+      -397.99999999999994,
+      -101.99999999999999,
+      46.00000000000001
+    ],
+    "to": [
+      -312.17154457849614,
+      -5.607041572032756,
+      -28.450478880012064
+    ],
+    "lens": 18.25845021366744,
+    "f": 1418,
+    "shift": 0.166686856824799,
+    "ratio": [
+      1100,
+      619
+    ]
+  },
+  "residuals": [
+    {
+      "feature": "west rotunda",
+      "world": [
+        -310.4,
+        71.6,
+        41.0
+      ],
+      "reference": [
+        381.0,
+        191.0
+      ],
+      "projection": [
+        381.15,
+        190.52
+      ],
+      "error_px": 0.5
+    },
+    {
+      "feature": "upper drum",
+      "world": [
+        -306.7,
+        65.1,
+        44.9
+      ],
+      "reference": [
+        407.0,
+        181.0
+      ],
+      "projection": [
+        401.45,
+        175.43
+      ],
+      "error_px": 7.86
+    },
+    {
+      "feature": "stone cap",
+      "world": [
+        -247.4,
+        -7.4,
+        41.45
+      ],
+      "reference": [
+        764.0,
+        194.0
+      ],
+      "projection": [
+        734.08,
+        190.55
+      ],
+      "error_px": 30.12
+    },
+    {
+      "feature": "illuminated name",
+      "world": [
+        -247.43,
+        -7.53,
+        34.4
+      ],
+      "reference": [
+        761.0,
+        228.0
+      ],
+      "projection": [
+        730.21,
+        219.66
+      ],
+      "error_px": 31.89
+    },
+    {
+      "feature": "side of cap",
+      "world": [
+        -233.7,
+        -9,
+        41.4
+      ],
+      "reference": [
+        789.0,
+        187.0
+      ],
+      "projection": [
+        766.13,
+        189.9
+      ],
+      "error_px": 23.05
+    },
+    {
+      "feature": "end of bow",
+      "world": [
+        -322.4,
+        43.7,
+        14.0
+      ],
+      "reference": [
+        355.0,
+        288.0
+      ],
+      "projection": [
+        403.35,
+        305.05
+      ],
+      "error_px": 51.26
+    },
+    {
+      "feature": "screen top",
+      "world": [
+        -265.0,
+        -14.0,
+        17.8
+      ],
+      "reference": [
+        687.0,
+        295.0
+      ],
+      "projection": [
+        704.22,
+        294.06
+      ],
+      "error_px": 17.25
+    },
+    {
+      "feature": "screen base",
+      "world": [
+        -265.0,
+        -14.0,
+        3.8
+      ],
+      "reference": [
+        686.0,
+        345.0
+      ],
+      "projection": [
+        697.25,
+        346.81
+      ],
+      "error_px": 11.39
+    },
+    {
+      "feature": "drum front",
+      "world": [
+        -324.1,
+        46.39,
+        11.9
+      ],
+      "reference": [
+        398.0,
+        297.0
+      ],
+      "projection": [
+        394.09,
+        312.18
+      ],
+      "error_px": 15.68
+    },
+    {
+      "feature": "community sign",
+      "world": [
+        -285.9,
+        -28.62,
+        1.7
+      ],
+      "reference": [
+        667.0,
+        404.0
+      ],
+      "projection": [
+        695.21,
+        383.68
+      ],
+      "error_px": 34.77
+    },
+    {
+      "feature": "flag",
+      "world": [
+        -301.4047313053462,
+        -17.369245574171234,
+        17.45
+      ],
+      "reference": [
+        604.0,
+        311.0
+      ],
+      "projection": [
+        620.99,
+        318.55
+      ],
+      "error_px": 18.59
+    },
+    {
+      "feature": "portal west",
+      "world": [
+        -325.32583751454854,
+        -1.5618176452491916,
+        5.7
+      ],
+      "reference": [
+        477.0,
+        359.0
+      ],
+      "projection": [
+        495.02,
+        375.45
+      ],
+      "error_px": 24.4
+    },
+    {
+      "feature": "portal east",
+      "world": [
+        -311.3741624854515,
+        -12.458182354750807,
+        5.7
+      ],
+      "reference": [
+        564.0,
+        375.0
+      ],
+      "projection": [
+        572.46,
+        373.88
+      ],
+      "error_px": 8.53
+    },
+    {
+      "feature": "portal foot",
+      "world": [
+        -311.3741624854515,
+        -12.458182354750807,
+        0.604
+      ],
+      "reference": [
+        563.0,
+        401.0
+      ],
+      "projection": [
+        572.02,
+        395.07
+      ],
+      "error_px": 10.8
+    },
+    {
+      "feature": "pavement edge",
+      "world": [
+        -338.2,
+        -37.2,
+        0.16
+      ],
+      "reference": [
+        627.0,
+        436.0
+      ],
+      "projection": [
+        558.82,
+        468.44
+      ],
+      "error_px": 75.5
+    },
+    {
+      "feature": "junction",
+      "world": [
+        -362.0,
+        -65.0,
+        0.0
+      ],
+      "reference": [
+        644.0,
+        545.0
+      ],
+      "projection": [
+        568.81,
+        608.93
+      ],
+      "error_px": 98.69
+    },
+    {
+      "feature": "distant towers",
+      "world": [
+        135.4,
+        676.45,
+        109.0
+      ],
+      "reference": [
+        446.0,
+        123.0
+      ],
+      "projection": [
+        464.61,
+        118.98
+      ],
+      "error_px": 19.03
+    },
+    {
+      "feature": "D tower",
+      "world": [
+        159.87,
+        546.24,
+        84.2
+      ],
+      "reference": [
+        520.0,
+        138.0
+      ],
+      "projection": [
+        538.84,
+        136.95
+      ],
+      "error_px": 18.87
+    }
+  ]
+}

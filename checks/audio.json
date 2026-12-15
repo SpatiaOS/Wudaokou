@@ -1,0 +1,13 @@
+{
+  "rate": 48000,
+  "channels": 2,
+  "duration_samples": 2880000,
+  "mixdown_samples": 2880064,
+  "max_waveform_difference": 2.384185791015625e-07,
+  "error_rms": 8.358699933618434e-08,
+  "channel_correlation": [
+    0.9999999999998209,
+    0.9999999999998403
+  ],
+  "previously_identical": true
+}

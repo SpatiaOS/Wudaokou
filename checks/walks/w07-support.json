@@ -1,0 +1,133 @@
+{
+ "name": "清华大学东南门",
+ "frames": 1440,
+ "eye_height_m": [
+  1.5334,
+  1.687
+ ],
+ "horizontal_nearest": [
+  912,
+  1.687,
+  0.1635,
+  3.0,
+  "东南门  20  /  campus approach and split access lanes",
+  "清华东南门  21  /  granite stone, calligraphic ink & flowe",
+  "",
+  0.014
+ ],
+ "view_nearest": [
+  1,
+  1.659,
+  1.3,
+  3.0,
+  "清华东南门  21  /  granite stone, calligraphic ink & flowe",
+  "",
+  "",
+  0.154
+ ],
+ "changes_gt55mm": [
+  [
+   912,
+   -0.158
+  ]
+ ],
+ "support": {
+  "清华东南门  21  /  granite stone, calligraphic ink & flowe": 911,
+  "东南门  20  /  campus approach and split access lanes": 529
+ },
+ "under35cm_count": 10,
+ "near_fov_count": 0,
+ "extremes": [
+  [
+   911,
+   1.5334,
+   1.3,
+   3.0,
+   "清华东南门  21  /  granite stone, calligraphic ink & flowe",
+   "",
+   "",
+   0.172
+  ],
+  [
+   912,
+   1.687,
+   0.1635,
+   3.0,
+   "东南门  20  /  campus approach and split access lanes",
+   "清华东南门  21  /  granite stone, calligraphic ink & flowe",
+   "",
+   0.014
+  ]
+ ],
+ "ankle_to_head": [
+  [
+   0.16350188851356506,
+   912,
+   "清华东南门  21  /  granite stone, calligraphic ink & flowe",
+   0.32,
+   [
+    -0.0072,
+    -0.0209,
+    0.158
+   ]
+  ],
+  [
+   0.44255271553993225,
+   912,
+   "清华东南门  21  /  granite stone, calligraphic ink & flowe",
+   0.6,
+   [
+    -0.0072,
+    -0.0209,
+    0.158
+   ]
+  ],
+  [
+   0.7223384380340576,
+   912,
+   "清华东南门  21  /  granite stone, calligraphic ink & flowe",
+   0.88,
+   [
+    -0.0072,
+    -0.0209,
+    0.158
+   ]
+  ],
+  [
+   1.0022438764572144,
+   912,
+   "清华东南门  21  /  granite stone, calligraphic ink & flowe",
+   1.16,
+   [
+    -0.0072,
+    -0.0209,
+    0.158
+   ]
+  ],
+  [
+   1.2821906805038452,
+   912,
+   "清华东南门  21  /  granite stone, calligraphic ink & flowe",
+   1.44,
+   [
+    -0.0072,
+    -0.0209,
+    0.158
+   ]
+  ],
+  [
+   1.3,
+   null,
+   "",
+   1.72,
+   null
+  ],
+  [
+   1.3,
+   null,
+   "",
+   1.91,
+   null
+  ]
+ ]
+}

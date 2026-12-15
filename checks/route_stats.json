@@ -1,0 +1,26 @@
+{
+  "camera": "R01    从优盛到清华东门  ·  连续航线",
+  "interpolation": [
+    "LINEAR"
+  ],
+  "subframe_max_error": [
+    0.0013460453360514333,
+    3.232876549442605e-05,
+    1.3216053154868641e-05,
+    0.0001235380246491502
+  ],
+  "subframes_checked": 4317,
+  "native_frames": 1440,
+  "path_m": 975.924,
+  "min_speed_m_s": 0.23,
+  "max_speed_m_s": 19.367,
+  "max_acceleration_m_s2": 6.167,
+  "max_rates_deg_s": [
+    15.0754,
+    3.5597,
+    1.4995
+  ],
+  "error_xyz_m": 0.0,
+  "error_forward": 4.428553909574026e-07,
+  "error_up": 6.085806446272772e-07
+}

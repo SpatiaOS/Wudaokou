@@ -1,0 +1,57 @@
+{
+  "realistic-modern-car": {
+    "source": "https://mint.gg/free-3d-models/realistic-modern-car",
+    "license": "CC0",
+    "sha256": "f9ff19ad40c8a066aa0575dc37795ea4697f9d066098d2f56a6afaedd918542a"
+  },
+  "black-sedan-car": {
+    "source": "https://mint.gg/free-3d-models/black-sedan-car",
+    "license": "CC0",
+    "sha256": "ed598c0e29afe7ab97c3da7d028e184c8a3886ce7146d808bba387c8a2783b1d"
+  },
+  "silver-sedan-car": {
+    "source": "https://mint.gg/free-3d-models/silver-sedan-car",
+    "license": "CC0",
+    "sha256": "2d8ddf500d0c52fba30eb434afc0cf8d1efec6136ce9acc344c4c94a64041e63"
+  },
+  "compact-suv": {
+    "source": "https://mint.gg/free-3d-models/compact-suv",
+    "license": "CC0",
+    "sha256": "579ca1c187ef3106260539f3489b830ac6ef269950f142743cf3433407a0cadf"
+  },
+  "electric-minivan": {
+    "source": "https://mint.gg/free-3d-models/electric-minivan",
+    "license": "CC0",
+    "sha256": "9d46c375de7a49c5960ff9f890ab1a34e58776fe9ee07969edaba95802f1bd84"
+  },
+  "blue-sedan-car": {
+    "source": "https://mint.gg/free-3d-models/blue-sedan-car",
+    "license": "CC0",
+    "sha256": "f46e9d8edc394d70daa2f11095393fff79bd782887e1e35a2a1d007d3d2b9833"
+  },
+  "red-crossover-suv": {
+    "source": "https://mint.gg/free-3d-models/red-crossover-suv",
+    "license": "CC0",
+    "sha256": "9fa055d1839ce21507c4cdb0c2f7a0a71fc359309dd32052a1a56e1cab01e3f2"
+  },
+  "navy-blue-luxury-sedan": {
+    "source": "https://mint.gg/free-3d-models/navy-blue-luxury-sedan",
+    "license": "CC0",
+    "sha256": "1cb04cc04f9a82545209f524e861d4f92f80c583bc89a82010f03dbad7f917f5"
+  },
+  "electric-station-wagon": {
+    "source": "https://mint.gg/free-3d-models/electric-station-wagon",
+    "license": "CC0",
+    "sha256": "f6e47b26df67858df542eb11a59fa21c5a1598965a72b028f7ac1f22e7e39e90"
+  },
+  "white-suv": {
+    "source": "https://mint.gg/free-3d-models/white-suv",
+    "license": "CC0",
+    "sha256": "605aae5729111408f9a32605566311f260ee4ce321d0b5e8b89dd4525b0cae55"
+  },
+  "blue-electric-hatchback": {
+    "source": "https://mint.gg/free-3d-models/blue-electric-hatchback",
+    "license": "CC0",
+    "sha256": "3992320174d8f37cf118bd15c8df1f78b39e24ff0ddabad0e5ba8dd90c9dc74d"
+  }
+}

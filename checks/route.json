@@ -1,0 +1,450 @@
+{
+  "blender": "4.5.17 LTS",
+  "scenes": 1,
+  "cameras": 65,
+  "objects": 4463,
+  "meshes": 1576,
+  "materials": 791,
+  "lights": 1271,
+  "unique_mesh_faces": 8671523,
+  "libraries": [],
+  "packed_images": 103,
+  "unpacked_images": [],
+  "videos_or_sequences": [],
+  "external_modifiers": [],
+  "sound": [
+    [
+      "BeforeTheChange.wav",
+      true
+    ],
+    [
+      "City.wav",
+      true
+    ]
+  ],
+  "frame_range": [
+    1,
+    1440
+  ],
+  "fps": 24,
+  "size": [
+    3840,
+    2160
+  ],
+  "animated_visibility": [],
+  "native_marker_cuts": [
+    {
+      "frame": 1,
+      "active": "01   五道口上空  /  Wudaokou",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 157,
+      "active": "02   十三号线  /  Southbound",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 276,
+      "active": "03   成府路  /  Chengfu Road",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 444,
+      "active": "04   五道口购物中心  /  U-Center",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 556,
+      "active": "05   华清嘉园  /  Huaqing",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 677,
+      "active": "06   清华科技园  /  TusPark",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 788,
+      "active": "07   双清路  /  Shuangqing Road",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 880,
+      "active": "08   清华大学  /  Southeast gate",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 972,
+      "active": "09   落日  /  Late sun",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 1092,
+      "active": "10   驶向上地  /  Northbound",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 1224,
+      "active": "11   胜算之门  /  The portal",
+      "bound": true,
+      "error": 0.0
+    },
+    {
+      "frame": 1320,
+      "active": "12   原点大厦  /  Blue hour",
+      "bound": true,
+      "error": 0.0
+    }
+  ],
+  "camera_check": {
+    "range_m": 4.0,
+    "samples": 1440,
+    "mesh_groups": 2448,
+    "animated_mesh_objects": 740,
+    "static_mesh_placements": 264961,
+    "queries": 17931,
+    "closest": {
+      "route00": {
+        "sample": "route00_0001",
+        "frame": 1,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route01": {
+        "sample": "route01_0049",
+        "frame": 49,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route02": {
+        "sample": "route02_0121",
+        "frame": 121,
+        "distance_m": 3.9686,
+        "object": "五道口国际食尚苑 · 餐饮市集",
+        "near": [
+          161.2516,
+          -19.2652,
+          18.5845
+        ]
+      },
+      "route03": {
+        "sample": "route03_0186",
+        "frame": 186,
+        "distance_m": 1.8339,
+        "object": "白蜡   /   05",
+        "near": [
+          118.696,
+          -30.312,
+          6.8385
+        ]
+      },
+      "route04": {
+        "sample": "route04_0219",
+        "frame": 219,
+        "distance_m": 1.8243,
+        "object": "13.09 · 成府路跨街梁 / Chengfu Road span",
+        "near": [
+          96.6455,
+          -35.223,
+          3.533
+        ]
+      },
+      "route05": {
+        "sample": "route05_0285",
+        "frame": 285,
+        "distance_m": 1.1648,
+        "object": "13.09 · 成府路跨街梁 / Chengfu Road span",
+        "near": [
+          52.7039,
+          -36.1163,
+          2.0712
+        ]
+      },
+      "route06": {
+        "sample": "route06_0292",
+        "frame": 292,
+        "distance_m": 1.1627,
+        "object": "13.09 · 成府路跨街梁 / Chengfu Road span",
+        "near": [
+          48.0372,
+          -36.2657,
+          2.0938
+        ]
+      },
+      "route07": {
+        "sample": "route07_0338",
+        "frame": 338,
+        "distance_m": 1.9283,
+        "object": "沿街冬青绿篱  /  Ligustrum 3",
+        "near": [
+          17.3485,
+          -37.5233,
+          0.697
+        ]
+      },
+      "route08": {
+        "sample": "route08_0412",
+        "frame": 412,
+        "distance_m": 2.2817,
+        "object": "信号灯与标牌 / Gantries",
+        "near": [
+          -32.5639,
+          -40.9691,
+          6.7737
+        ]
+      },
+      "route09": {
+        "sample": "route09_0433",
+        "frame": 433,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route10": {
+        "sample": "route10_0481",
+        "frame": 481,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route11": {
+        "sample": "route11_0529",
+        "frame": 529,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route12": {
+        "sample": "route12_0577",
+        "frame": 577,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route13": {
+        "sample": "route13_0625",
+        "frame": 625,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route14": {
+        "sample": "route14_0673",
+        "frame": 673,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route15": {
+        "sample": "route15_0721",
+        "frame": 721,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route16": {
+        "sample": "route16_0769",
+        "frame": 769,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route17": {
+        "sample": "route17_0817",
+        "frame": 817,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route18": {
+        "sample": "route18_0865",
+        "frame": 865,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route19": {
+        "sample": "route19_0913",
+        "frame": 913,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route20": {
+        "sample": "route20_0961",
+        "frame": 961,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route21": {
+        "sample": "route21_1009",
+        "frame": 1009,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route22": {
+        "sample": "route22_1057",
+        "frame": 1057,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route23": {
+        "sample": "route23_1105",
+        "frame": 1105,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route24": {
+        "sample": "route24_1153",
+        "frame": 1153,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route25": {
+        "sample": "route25_1201",
+        "frame": 1201,
+        "distance_m": 4.0,
+        "object": "",
+        "near": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "route26": {
+        "sample": "route26_1255",
+        "frame": 1255,
+        "distance_m": 1.6877,
+        "object": "信号灯与标牌 / Gantries",
+        "near": [
+          -372.8074,
+          229.5413,
+          6.6237
+        ]
+      },
+      "route27": {
+        "sample": "route27_1339",
+        "frame": 1339,
+        "distance_m": 1.4143,
+        "object": "雪松  /   0",
+        "near": [
+          -375.6133,
+          288.7722,
+          3.076
+        ]
+      },
+      "route28": {
+        "sample": "route28_1392",
+        "frame": 1392,
+        "distance_m": 2.1132,
+        "object": "清华东南门  21  /  granite stone, calligraphic ink & flowe",
+        "near": [
+          -374.9331,
+          311.3575,
+          0.181
+        ]
+      },
+      "route29": {
+        "sample": "route29_1440",
+        "frame": 1440,
+        "distance_m": 1.4846,
+        "object": "清华东南门  21  /  granite stone, calligraphic ink & flowe",
+        "near": [
+          -375.0996,
+          319.328,
+          0.166
+        ]
+      }
+    },
+    "under_60cm": []
+  }
+}

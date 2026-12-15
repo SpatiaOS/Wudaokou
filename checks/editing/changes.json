@@ -1,0 +1,15 @@
+{
+  "original": {
+    "mesh_coordinates_topology_materials_and_attributes": "79c7f59a1df0a5f3299193545d9347c907661f121bf87b8f8fcab2fe720af5cd",
+    "objects_at_first_frame": "3f258db58e926a0531a43a3aac55c3e5e260cf0e03a49188bd27e5cff5ea779a",
+    "animation_and_handles": "45f448c6d13746ee3f6b09cd0e570cd0decb67502491e99ea1717715970c6f9c",
+    "used_material_inputs_and_connections": "ad1e6e6f14ceb52b4a7c002f5d11f57c16820b5cbd284853cb94e7377e362541"
+  },
+  "packed": {
+    "mesh_coordinates_topology_materials_and_attributes": "79c7f59a1df0a5f3299193545d9347c907661f121bf87b8f8fcab2fe720af5cd",
+    "objects_at_first_frame": "3f258db58e926a0531a43a3aac55c3e5e260cf0e03a49188bd27e5cff5ea779a",
+    "animation_and_handles": "45f448c6d13746ee3f6b09cd0e570cd0decb67502491e99ea1717715970c6f9c",
+    "used_material_inputs_and_connections": "ad1e6e6f14ceb52b4a7c002f5d11f57c16820b5cbd284853cb94e7377e362541"
+  },
+  "material_delta": {}
+}

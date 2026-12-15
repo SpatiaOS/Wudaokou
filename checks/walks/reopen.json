@@ -1,0 +1,237 @@
+{
+  "walks": {
+    "w01": {
+      "name": "五道口站北行站台",
+      "frames": 1440,
+      "quarter_frame_samples": 5757,
+      "eval_frames": [
+        1,
+        82,
+        316,
+        503,
+        557,
+        877,
+        941,
+        1026,
+        1410,
+        1440
+      ],
+      "eye_error_m": 1.169954877446146e-05,
+      "view_error": 2.3728081493518023e-07,
+      "speed_m_s": 1.2167,
+      "path_length_m": 66.6467,
+      "angular_speeds_deg_s": [
+        10.443,
+        0.685
+      ],
+      "lens_mm": 23.5,
+      "keys": [
+        25,
+        25,
+        25,
+        14,
+        14
+      ]
+    },
+    "w02": {
+      "name": "优盛广场外街",
+      "frames": 1440,
+      "quarter_frame_samples": 5757,
+      "eval_frames": [
+        1,
+        82,
+        316,
+        503,
+        557,
+        877,
+        941,
+        1026,
+        1410,
+        1440
+      ],
+      "eye_error_m": 2.9059142035289286e-05,
+      "view_error": 3.554481399618555e-07,
+      "speed_m_s": 1.46,
+      "path_length_m": 79.9622,
+      "angular_speeds_deg_s": [
+        6.114,
+        2.015
+      ],
+      "lens_mm": 22.0,
+      "keys": [
+        25,
+        25,
+        25,
+        11,
+        11
+      ]
+    },
+    "w03": {
+      "name": "华清嘉园沿街底商",
+      "frames": 1440,
+      "quarter_frame_samples": 5757,
+      "eval_frames": [
+        1,
+        82,
+        316,
+        503,
+        557,
+        877,
+        941,
+        1026,
+        1410,
+        1440
+      ],
+      "eye_error_m": 2.604374686339987e-05,
+      "view_error": 1.2582660864327166e-06,
+      "speed_m_s": 1.4873,
+      "path_length_m": 81.4612,
+      "angular_speeds_deg_s": [
+        5.505,
+        0.836
+      ],
+      "lens_mm": 28.0,
+      "keys": [
+        25,
+        25,
+        25,
+        12,
+        12
+      ]
+    },
+    "w04": {
+      "name": "华清嘉园宅间小路",
+      "frames": 1440,
+      "quarter_frame_samples": 5757,
+      "eval_frames": [
+        1,
+        82,
+        316,
+        503,
+        557,
+        877,
+        941,
+        1026,
+        1410,
+        1440
+      ],
+      "eye_error_m": 2.8131847177311236e-05,
+      "view_error": 4.300734308261219e-07,
+      "speed_m_s": 1.5891,
+      "path_length_m": 86.6635,
+      "angular_speeds_deg_s": [
+        9.868,
+        2.181
+      ],
+      "lens_mm": 24.0,
+      "keys": [
+        25,
+        25,
+        25,
+        12,
+        12
+      ]
+    },
+    "w05": {
+      "name": "原心广场与胜算之门",
+      "frames": 1440,
+      "quarter_frame_samples": 5757,
+      "eval_frames": [
+        1,
+        82,
+        316,
+        503,
+        557,
+        877,
+        941,
+        1026,
+        1410,
+        1440
+      ],
+      "eye_error_m": 5.155652738263955e-05,
+      "view_error": 8.297953481868419e-07,
+      "speed_m_s": 1.6019,
+      "path_length_m": 87.7423,
+      "angular_speeds_deg_s": [
+        7.432,
+        1.615
+      ],
+      "lens_mm": 23.0,
+      "keys": [
+        25,
+        25,
+        25,
+        12,
+        12
+      ]
+    },
+    "w06": {
+      "name": "清华科技园阳光厅",
+      "frames": 1440,
+      "quarter_frame_samples": 5757,
+      "eval_frames": [
+        1,
+        82,
+        316,
+        503,
+        557,
+        877,
+        941,
+        1026,
+        1410,
+        1440
+      ],
+      "eye_error_m": 0.00010050937310882527,
+      "view_error": 3.998401124775034e-07,
+      "speed_m_s": 1.4282,
+      "path_length_m": 78.2346,
+      "angular_speeds_deg_s": [
+        4.063,
+        5.732
+      ],
+      "lens_mm": 22.0,
+      "keys": [
+        25,
+        25,
+        25,
+        12,
+        12
+      ]
+    },
+    "w07": {
+      "name": "清华大学东南门",
+      "frames": 1440,
+      "quarter_frame_samples": 5757,
+      "eval_frames": [
+        1,
+        82,
+        316,
+        503,
+        557,
+        877,
+        941,
+        1026,
+        1410,
+        1440
+      ],
+      "eye_error_m": 5.963386911141185e-05,
+      "view_error": 3.7481941351955366e-07,
+      "speed_m_s": 1.4595,
+      "path_length_m": 79.9085,
+      "angular_speeds_deg_s": [
+        16.637,
+        1.677
+      ],
+      "lens_mm": 25.0,
+      "keys": [
+        29,
+        29,
+        29,
+        14,
+        14
+      ]
+    }
+  },
+  "version": "4.5.17 LTS",
+  "curves_sha256": "2891b807333288e1197b5facc12c446b38e14ccb1517f2be88aaa0de927e370c"
+}
